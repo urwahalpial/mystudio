@@ -1,0 +1,2525 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Urwah Alpial portfolio</title>
+    <meta name="description" content="Urwah Alpial is a UX/UI designer based in Dallas, Texas." />
+    <meta name="theme-color" content="#000000" />
+    <link rel="canonical" href="https://urwah.studio/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Urwah Alpial, UX/UI designer" />
+    <meta property="og:description" content="Case studies, interface design, posters and illustration." />
+    <meta property="og:url" content="https://urwah.studio/" />
+    <meta property="og:image" content="https://urwah.studio/images/preview.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <nav class="wrap" aria-label="Main">
+      <div class="in">
+        <a class="logo" href="#home">urwah.</a>
+        <div class="pill">
+          <a href="#home" data-nav="home">Home</a>
+          <div class="drop">
+            <button type="button" id="workBtn" data-nav="work" aria-expanded="false" aria-controls="workMenu">
+              Work<svg viewBox="0 0 20 20" aria-hidden="true">
+                <path
+                  d="M4 7L10 13L16 7"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </button>
+            <div id="workMenu" hidden>
+              <a href="#case-studies"><b>Case studies</b><span>CarWise and Finch</span></a
+              ><a href="#side-quests"><b>Side quests</b><span>Smaller projects and art</span></a>
+            </div>
+          </div>
+          <a href="#about" data-nav="about">About</a><a href="#contact">Contact</a>
+        </div>
+        <a class="cvl" href="Urwah_Alpial_Resume.pdf" target="_blank" rel="noopener">Résumé</a>
+      </div>
+    </nav>
+
+    <!-- Finch concept drawings. The sun and clouds are original, not Finch's characters. -->
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <defs>
+        <clipPath id="snc"><circle cx="60" cy="60" r="44" /></clipPath>
+        <g id="snb">
+          <circle cx="60" cy="60" r="44" fill="#ffcb2e" />
+          <path d="M60 4A56 56 0 0 0 4 60A56 56 0 0 0 30 108Q8 60 60 4Z" fill="#ffdf70" clip-path="url(#snc)" />
+          <g fill="#ff9440" opacity=".6">
+            <ellipse cx="33" cy="70" rx="7.500" ry="5" />
+            <ellipse cx="87" cy="70" rx="7.500" ry="5" />
+          </g>
+        </g>
+        <symbol id="sunS" viewBox="0 0 120 120">
+          <use href="#snb" />
+          <path
+            d="M36 59Q43 65 50 59M70 59Q77 65 84 59M55 73Q60 77 65 73"
+            fill="none"
+            stroke="#14264f"
+            stroke-width="3.600"
+            stroke-linecap="round"
+          />
+        </symbol>
+        <symbol id="sunH" viewBox="0 0 120 120">
+          <use href="#snb" />
+          <circle cx="44" cy="58" r="4.600" fill="#14264f" />
+          <circle cx="76" cy="58" r="4.600" fill="#14264f" />
+          <path d="M50 70Q60 82 70 70" fill="none" stroke="#14264f" stroke-width="3.600" stroke-linecap="round" />
+        </symbol>
+        <symbol id="rays" viewBox="0 0 200 200">
+          <g stroke="#ffcb2e" stroke-width="9" stroke-linecap="round">
+            <path id="ry" d="M100 14V30" />
+            <use href="#ry" transform="rotate(45 100 100)" />
+            <use href="#ry" transform="rotate(90 100 100)" />
+            <use href="#ry" transform="rotate(135 100 100)" />
+            <use href="#ry" transform="rotate(180 100 100)" />
+            <use href="#ry" transform="rotate(225 100 100)" />
+            <use href="#ry" transform="rotate(270 100 100)" />
+            <use href="#ry" transform="rotate(315 100 100)" />
+          </g>
+        </symbol>
+        <symbol id="cld" viewBox="0 0 150 74">
+          <circle cx="36" cy="48" r="25" />
+          <circle cx="74" cy="34" r="33" />
+          <circle cx="114" cy="47" r="26" />
+          <rect x="11" y="44" width="129" height="29" rx="14.500" />
+        </symbol>
+        <symbol id="i0" viewBox="0 0 64 48">
+          <use href="#sunS" x="14" y="-4" width="38" height="38" />
+          <use href="#cld" x="2" y="16" width="60" height="30" fill="#fff" />
+        </symbol>
+        <symbol id="i1" viewBox="0 0 64 48">
+          <use href="#sunH" x="8" y="-3" width="46" height="46" />
+          <use href="#cld" x="26" y="27" width="38" height="19" fill="#fff" />
+        </symbol>
+        <symbol id="i2" viewBox="0 0 64 48">
+          <use href="#rays" x="4" y="-4" width="56" height="56" />
+          <use href="#sunH" x="12" y="4" width="40" height="40" />
+        </symbol>
+        <symbol id="i3" viewBox="0 0 64 48">
+          <use href="#cld" x="2" y="12" width="60" height="30" fill="#fff" />
+          <path d="M22 30q4 4 8 0M36 30q4 4 8 0" fill="none" stroke="#14264f" stroke-width="2.400" stroke-linecap="round" />
+        </symbol>
+      </defs>
+    </svg>
+    <main>
+      <!-- ============ HOME ============ -->
+      <section class="wrap on" data-view="home" data-title="Urwah Alpial, UX/UI designer">
+        <div class="in">
+          <header class="intro">
+            <h1 tabindex="-1">Hi, I’m Urwah.</h1>
+            <p class="lead">
+              I’m a UX/UI designer based in Dallas, Texas. I connect marketing and UX/UI, using research and design to make things clear and
+              easy for people to use.
+            </p>
+            <a class="btn" href="Urwah_Alpial_Resume.pdf" target="_blank" rel="noopener">View résumé</a>
+          </header>
+          <div class="grid">
+            <a class="tile wide" href="#carwise"
+              ><span class="pic screens"
+                ><img class="b" src="images/carwise-signup.webp" alt="CarWise sign-up screen" /><span class="sh"></span
+                ><img class="a" src="images/carwise-login.webp" alt="CarWise login screen with a red car in an open hand" /></span
+              ><span class="cap"
+                ><h2>CarWise, powered by Capital One</h2>
+                <p>
+                  A guided digital experience for first-time car buyers. I led the research on what confuses them about financing, what
+                  worries them at the dealership, and what would help them feel prepared.
+                </p></span
+              ></a
+            >
+            <a class="tile wide" href="#finch"
+              ><span class="pic fin"
+                ><img
+                  class="shot"
+                  src="images/finch-cover.webp"
+                  alt="Three Finch concept screens on a yellow and blue sky: an energy check-in, one goal for today, and an evening recap" /></span
+              ><span class="cap"
+                ><h2>Finch, a quieter home screen</h2>
+                <p>
+                  A concept redesign of the Finch self-care app for low-energy days, based on published reviews and design critiques.
+                </p></span
+              ></a
+            >
+          </div>
+          <header class="sub">
+            <h2>Posters and illustration</h2>
+            <p>Tap any piece to see it larger, or visit <a href="#side-quests">Side quests</a>.</p>
+          </header>
+          <div class="wall">
+            <figure class="big">
+              <button class="pic pu zoom" type="button">
+                <img src="images/contact-poster.webp" alt="Contact poster with a blue brain, wifi and bluetooth symbols" />
+              </button>
+              <figcaption>Contact poster</figcaption>
+            </figure>
+            <figure>
+              <button class="pic pk zoom" type="button">
+                <img src="images/spaced-out-poster.webp" alt="Spaced Out poster: purple line-drawn mountains under a field of planets" />
+              </button>
+              <figcaption>Spaced Out poster</figcaption>
+            </figure>
+            <figure>
+              <button class="pic pu zoom" type="button">
+                <img src="images/prescription.webp" alt="Ink drawing of a pill bottle with tiny people among the pills" />
+              </button>
+              <figcaption>Prescription illustration</figcaption>
+            </figure>
+            <figure class="big">
+              <button class="pic pk zoom" type="button">
+                <img src="images/spca-poster.webp" alt="SPCA pet adoption poster at a bus stop" />
+              </button>
+              <figcaption>SPCA adoption poster</figcaption>
+            </figure>
+            <figure class="big">
+              <button class="pic pu zoom" type="button">
+                <img src="images/summer-24.webp" alt="Comic-style pink and black summer event graphic" />
+              </button>
+              <figcaption>Summer 24 event graphic</figcaption>
+            </figure>
+            <figure class="mn">
+              <button class="pic pk zoom" type="button">
+                <img src="images/moon.webp" alt="Ink drawing of a striped crescent moon with clouds and stars" />
+              </button>
+              <figcaption>Moon illustration</figcaption>
+            </figure>
+          </div>
+          <header class="sub"><h2>Design roles</h2></header>
+          <div class="grid">
+            <article>
+              <button class="pic pu zoom ehr" type="button">
+                <img src="images/practice-ehr.svg" alt="Practice EHR patient search screen with sample data" />
+              </button>
+              <div class="cap">
+                <h3>Practice EHR</h3>
+                <b>Assistant UX/UI Designer</b>
+                <p>Web and interface design for a medical software company. This screen uses sample data, not real patient information.</p>
+              </div>
+            </article>
+            <article>
+              <span class="pic bk"
+                ><svg
+                  viewBox="0 0 500 400"
+                  role="img"
+                  aria-label="The letters A B C in English and the first three letters in Urdu"
+                  style="height: 100%"
+                >
+                  <g fill="#ffc4dd">
+                    <text x="70" y="146" font-size="132" font-weight="700" textLength="360" lengthAdjust="spacing">ABC</text>
+                  </g>
+                  <g fill="#cdb9ff">
+                    <path
+                      transform="translate(398 306) scale(0.135)"
+                      d="M119 -101 94 -107Q99 -127 105 -180Q111 -232 115 -323L127 -594Q129 -646 133 -685Q137 -724 146 -759Q154 -794 170 -834Q186 -874 211 -928L235 -920Q228 -898 220 -848Q213 -797 208 -706L192 -414Q188 -336 170 -256Q151 -175 119 -101Z"
+                    />
+                    <path
+                      transform="translate(231 306) scale(0.135)"
+                      d="M577 350Q556 328 542 315Q527 302 515 292Q503 281 488 271V262Q495 251 508 236Q520 220 535 204Q550 188 562 176Q575 163 581 159H591Q631 185 652 206Q674 226 674 248Q674 271 648 298Q623 324 585 350ZM378 24Q311 24 252 14Q192 4 147 -20Q102 -43 76 -84Q51 -126 51 -189Q51 -264 81 -361L114 -356Q113 -347 112 -338Q111 -329 111 -313Q112 -269 132 -242Q153 -215 195 -202Q235 -190 292 -184Q349 -179 424 -179Q503 -179 582 -188Q662 -198 736 -215Q809 -232 872 -254Q934 -275 978 -299Q1018 -319 1046 -344Q1073 -369 1094 -398Q1114 -427 1130 -461L1158 -455Q1138 -369 1106 -301Q1075 -233 1035 -187Q997 -144 940 -110Q883 -76 814 -50Q745 -25 670 -8Q595 8 520 16Q445 24 378 24Z"
+                    />
+                    <path
+                      transform="translate(57 306) scale(0.135)"
+                      d="M502 362Q479 340 464 326Q450 313 439 303Q428 293 413 283V273Q420 263 433 248Q446 232 460 216Q475 200 488 188Q500 175 506 171H516Q542 187 558 200Q574 213 584 225Q598 208 612 193Q626 178 638 167Q649 156 654 153H664Q704 178 726 198Q747 219 747 242Q747 265 722 292Q696 318 659 344H651Q645 336 638 330Q630 323 619 313Q608 303 588 287Q569 320 511 362ZM578 501Q564 486 550 474Q537 462 524 451Q512 440 499 430V422Q512 404 528 386Q545 369 560 354Q576 340 585 334H593Q621 353 642 374Q664 395 664 414Q664 431 646 450Q628 470 586 501ZM378 24Q311 24 252 14Q192 4 147 -20Q102 -43 76 -84Q51 -126 51 -189Q51 -264 81 -361L114 -356Q113 -347 112 -338Q111 -329 111 -313Q112 -269 132 -242Q153 -215 195 -202Q235 -190 292 -184Q349 -179 424 -179Q503 -179 582 -188Q662 -198 736 -215Q809 -232 872 -254Q934 -275 978 -299Q1018 -319 1046 -344Q1073 -369 1094 -398Q1114 -427 1130 -461L1158 -455Q1138 -369 1106 -301Q1075 -233 1035 -187Q997 -144 940 -110Q883 -76 814 -50Q745 -25 670 -8Q595 8 520 16Q445 24 378 24Z"
+                    />
+                  </g></svg
+              ></span>
+              <div class="cap">
+                <h3>Breaking Barriers</h3>
+                <b>Director of Creative Services &amp; Marketing</b>
+                <p>Social media posts and a marketing website for a nonprofit teaching children English and Urdu in Pakistan.</p>
+              </div>
+            </article>
+            <article class="last">
+              <button class="pic pk zoom" type="button">
+                <img src="images/little-leaders-schedule.webp" alt="Little Leaders Montessori virtual class schedule" />
+              </button>
+              <div class="cap">
+                <h3>Little Leaders Montessori</h3>
+                <b>Head Creative Director</b>
+                <p>Social media, marketing campaigns, and promotional materials.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ CARWISE CASE STUDY ============ -->
+      <article class="wrap" data-view="carwise" data-tab="work" data-title="CarWise case study by Urwah Alpial">
+        <div class="in">
+          <header class="head">
+            <a class="back" href="#case-studies" aria-label="Back to case studies"
+              ><svg viewBox="0 0 44 44" aria-hidden="true">
+                <path
+                  d="M36 22H9M21 10L9 22L21 34"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="4"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                /></svg
+            ></a>
+            <h1 tabindex="-1">CarWise, powered by Capital One</h1>
+            <p class="lead">
+              A guided digital experience that gets first-time car buyers ready for financing, pricing, and the dealership before they ever
+              walk in.
+            </p>
+          </header>
+          <span class="pic screens"
+            ><img class="b" src="images/carwise-signup.webp" alt="CarWise sign-up screen" /><span class="sh"></span
+            ><img class="a" src="images/carwise-login.webp" alt="CarWise login screen"
+          /></span>
+          <dl class="meta">
+            <div>
+              <dt>My role</dt>
+              <dd>Research Lead: survey, interview insights, and wireframes</dd>
+            </div>
+            <div>
+              <dt>Team</dt>
+              <dd>Urwah Alpial, Angelly Tejada, Chunnu Ghimire, Asmaa Adi, and Mason Thomas</dd>
+            </div>
+            <div>
+              <dt>Project</dt>
+              <dd>Applied Experience Design, UT Dallas, with Capital One</dd>
+            </div>
+            <div>
+              <dt>Tools</dt>
+              <dd>Figma, Adobe Creative Suite, Procreate, Notion, and PowerPoint</dd>
+            </div>
+          </dl>
+
+          <div class="jump">
+            <button type="button" data-j="c-market">Research</button><button type="button" data-j="c-max">Persona</button
+            ><button type="button" data-j="c-wire">Wireframes</button><button type="button" data-j="c-brand">Brand</button
+            ><button type="button" data-j="c-walk">Try the prototype</button>
+          </div>
+
+          <section class="two">
+            <div>
+              <h2>The challenge</h2>
+              <p>
+                Capital One designers challenged our team to find out why buying a car feels so overwhelming and intimidating the first
+                time.
+              </p>
+              <p>
+                Through a survey, interviews, and market research, we found that first-time buyers often didn’t understand financing terms,
+                realistic pricing, hidden fees, or how negotiating works. They felt unprepared, so they hesitated.
+              </p>
+            </div>
+            <div>
+              <h2>Our answer</h2>
+              <p>
+                CarWise prepares buyers before they step into a dealership. It breaks the process into simple steps, so they can see what
+                they can afford, spot possible fees, and recognize common dealership tactics.
+              </p>
+              <p>By the time they talk to a salesperson, they know what to ask.</p>
+            </div>
+          </section>
+
+          <section class="sec" id="c-market">
+            <h2>Learning the market</h2>
+            <div><p>We looked at how people shop for cars today, what gets in their way, and what helps them walk in prepared.</p></div>
+            <ul class="mk full">
+              <li>
+                <h3>Who’s buying</h3>
+                <div>
+                  <p><span>Online first</span>About 92% of buyers research online before they buy.</p>
+                  <p><span>Practical</span>Quality, performance, efficiency, features, and reputation matter more than style.</p>
+                  <p><span>Careful with money</span>Gen Z buyers use budgeting apps and often have more than one income.</p>
+                </div>
+              </li>
+              <li>
+                <h3>What frustrates them</h3>
+                <div>
+                  <p><span>Time</span>The process takes too long, often three to five hours.</p>
+                  <p><span>Trust</span>Hidden fees and confusing financing make dealers hard to believe.</p>
+                </div>
+              </li>
+              <li>
+                <h3>What helps</h3>
+                <div>
+                  <p><span>One full price</span>Asking several dealers online for the out-the-door price makes offers easy to compare.</p>
+                  <p><span>Separate deals</span>Settle the car’s price first, then the trade-in, then the financing.</p>
+                </div>
+              </li>
+              <li>
+                <h3>Trends we followed</h3>
+                <div>
+                  <p>
+                    <span>Spatial computing</span>Headsets like Apple Vision Pro and Microsoft HoloLens place digital objects in the real
+                    world.
+                  </p>
+                  <p>
+                    <span>Gen Z activism</span>This generation is facing rising costs and inequality, and uses technology to speak up about
+                    it.
+                  </p>
+                </div>
+              </li>
+            </ul>
+          </section>
+
+          <section class="sec">
+            <h2>Three insights</h2>
+            <div><p>Each one pointed to something we could design.</p></div>
+            <ul class="three full">
+              <li class="pk">
+                <h3>Informed buyers are in control</h3>
+                <p>The internet shifted power to the buyer. Being prepared is the best defense against overspending and pressure.</p>
+                <p>In CarWise: the Learning Center</p>
+              </li>
+              <li class="pu">
+                <h3>Time and openness win</h3>
+                <p>Buyers choose dealers who respect their time and are upfront about pricing and fees.</p>
+                <p>In CarWise: scores, reviews, and prices side by side</p>
+              </li>
+              <li style="background: #f1ebff; color: #000">
+                <h3>Shop for the loan, too</h3>
+                <p>Financing shouldn’t be an afterthought. Getting pre-approved first is the biggest step toward a fair deal.</p>
+                <p>In CarWise: pre-qualify before you visit</p>
+              </li>
+            </ul>
+            <div class="full" style="margin-top: 26px">
+              <h3>Slides from our research</h3>
+              <div class="deck" tabindex="0" role="group" aria-label="Research slides">
+                <button type="button" class="zoomer" data-w="1">
+                  <img loading="lazy" src="images/carwise-slide-buyer-profile.webp" alt="Research slide: New car buyer profile" /><span
+                    >New car buyer profile</span
+                  ></button
+                ><button type="button" class="zoomer" data-w="1">
+                  <img
+                    loading="lazy"
+                    src="images/carwise-slide-negotiate.webp"
+                    alt="Research slide: Negotiate remotely and control the process"
+                  /><span>Negotiate remotely and control the process</span></button
+                ><button type="button" class="zoomer" data-w="1">
+                  <img loading="lazy" src="images/carwise-slide-big-picture.webp" alt="Research slide: The big picture" /><span
+                    >The big picture</span
+                  ></button
+                ><button type="button" class="zoomer" data-w="1">
+                  <img loading="lazy" src="images/carwise-slide-key-insights.webp" alt="Research slide: Key insights" /><span
+                    >Key insights</span
+                  ></button
+                ><button type="button" class="zoomer" data-w="1">
+                  <img loading="lazy" src="images/carwise-slide-chase.webp" alt="Research slide: Chase Bank Education Center" /><span
+                    >Chase Bank Education Center</span
+                  ></button
+                ><button type="button" class="zoomer" data-w="1">
+                  <img
+                    loading="lazy"
+                    src="images/carwise-slide-nerdwallet.webp"
+                    alt="Research slide: NerdWallet first-time car buyer’s guide"
+                  /><span>NerdWallet first-time car buyer’s guide</span></button
+                ><button type="button" class="zoomer" data-w="1">
+                  <img loading="lazy" src="images/carwise-slide-reddit.webp" alt="Research slide: Reddit personal finance community" /><span
+                    >Reddit personal finance community</span
+                  ></button
+                ><button type="button" class="zoomer" data-w="1">
+                  <img loading="lazy" src="images/carwise-slide-trends.webp" alt="Research slide: Tech and culture trends" /><span
+                    >Tech and culture trends</span
+                  >
+                </button>
+              </div>
+            </div>
+          </section>
+
+          <section class="sec" id="c-people">
+            <h2>Surveying <span class="nb">first-time</span> buyers</h2>
+            <div>
+              <p>
+                I led the research and wrote the survey, which got 110 responses. I wanted to know how prepared people felt, what confused
+                them, and what they thought they were missing.
+              </p>
+            </div>
+            <div class="stats full">
+              <ul>
+                <li style="--v: 78%; --c: #ffc4dd">
+                  <b>78%</b>
+                  <div>
+                    <p>felt anxious and unsure how to start buying a car with a loan</p>
+                    <i></i>
+                  </div>
+                </li>
+                <li style="--v: 74%; --c: #cdb9ff">
+                  <b>74%</b>
+                  <div>
+                    <p>were confused by auto and banking terms such as APR</p>
+                    <i></i>
+                  </div>
+                </li>
+                <li style="--v: 58%; --c: #ffc4dd">
+                  <b>58%</b>
+                  <div>
+                    <p>had never checked their credit score</p>
+                    <i></i>
+                  </div>
+                </li>
+                <li style="--v: 20%; --c: #cdb9ff">
+                  <b>20%</b>
+                  <div>
+                    <p>felt confident about how credit scores and loans connect</p>
+                    <i></i>
+                  </div>
+                </li>
+              </ul>
+              <p class="small">Survey of 110 people. 90% were under 25, 80% were students, and 57% had a source of income.</p>
+            </div>
+          </section>
+
+          <section class="sec">
+            <h2>Talking it through</h2>
+            <div>
+              <p>
+                I also interviewed five people ages 18 to 23, including students and alumni. I kept it casual, so they could tell their
+                stories and take the conversation wherever felt natural. These were some of my questions:
+              </p>
+              <ul class="asks">
+                <li>How confident are you in understanding financing terms?</li>
+                <li>What worries you most about visiting a dealership?</li>
+                <li>What information do you wish you had at the start?</li>
+                <li>Who do you rely on for advice when buying a car?</li>
+                <li>What tools would make this process less stressful?</li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="sec">
+            <h2>What we heard</h2>
+            <div><p>Three themes came up again and again, and each one pointed to something CarWise needed to do.</p></div>
+            <ul class="three full">
+              <li class="pk">
+                <h3>Confidence</h3>
+                <p>Many people weren’t sure about APR, loan length, or what they’d pay in total.</p>
+                <p>Simple, clear financial education</p>
+              </li>
+              <li class="pu">
+                <h3>Pressure</h3>
+                <p>They feared dealership pressure and didn’t know how to respond to unfamiliar fees or add-ons.</p>
+                <p>Negotiation guidance and warning signs</p>
+              </li>
+              <li style="background: #f1ebff; color: #000">
+                <h3>Support</h3>
+                <p>Several leaned on friends or family because they felt unprepared to decide alone.</p>
+                <p>Help that builds independence</p>
+              </li>
+            </ul>
+          </section>
+
+          <section class="sec">
+            <h2>What was already out there</h2>
+            <div>
+              <p>
+                We studied three places buyers already go for help. None of them took someone from learning to comparing to financing
+                without sending them somewhere else or selling them something.
+              </p>
+            </div>
+            <ul class="cmp full">
+              <li>
+                <h3>Chase Bank Education Center<small>Direct competitor</small></h3>
+                <div>
+                  <span>What works</span>
+                  <ul>
+                    <li><b>Connected.</b> Articles lead straight to Chase tools and applications.</li>
+                    <li><b>Trusted.</b> People believe a bank they know over an anonymous source.</li>
+                    <li><b>Useful.</b> Calculators help buyers decide with real numbers.</li>
+                  </ul>
+                </div>
+                <div>
+                  <span>What’s missing</span>
+                  <ul>
+                    <li><b>Neutrality.</b> The content is there to sell Chase products.</li>
+                    <li><b>Community.</b> There are no forums or Q&amp;A.</li>
+                    <li><b>Search.</b> You scroll through pages of articles to find one.</li>
+                  </ul>
+                </div>
+              </li>
+              <li>
+                <h3>
+                  NerdWallet’s <b class="nb" style="font-weight: inherit">first-time</b> car buyer guide<small>Indirect competitor</small>
+                </h3>
+                <div>
+                  <span>What works</span>
+                  <ul>
+                    <li><b>Unbiased.</b> It compares dealer, bank, and credit union financing.</li>
+                    <li><b>Detailed.</b> It gives a budget formula, a loan calculator, and an insurance comparison.</li>
+                    <li><b>Linked up.</b> It connects to lender reviews and other NerdWallet tools.</li>
+                  </ul>
+                </div>
+                <div>
+                  <span>What’s missing</span>
+                  <ul>
+                    <li><b>A next step.</b> It sends people to other sites to get the loan or the car.</li>
+                    <li><b>Pre-qualification.</b> It refers people to lenders but doesn’t lend.</li>
+                    <li><b>Conversation.</b> There’s no back-and-forth.</li>
+                  </ul>
+                </div>
+              </li>
+              <li>
+                <h3>Reddit’s personal finance community<small>Indirect competitor</small></h3>
+                <div>
+                  <span>What works</span>
+                  <ul>
+                    <li><b>Real.</b> Advice comes from people who’ve been there.</li>
+                    <li><b>Fast.</b> Answers arrive in hours, sometimes minutes.</li>
+                    <li><b>Anonymous.</b> It’s easier to be honest about debt or salary.</li>
+                  </ul>
+                </div>
+                <div>
+                  <span>What’s missing</span>
+                  <ul>
+                    <li><b>Accuracy.</b> Bad advice can be upvoted before anyone corrects it.</li>
+                    <li><b>Accountability.</b> No one checks a post before it goes up.</li>
+                    <li><b>Order.</b> The best insights are buried in long threads.</li>
+                  </ul>
+                </div>
+              </li>
+            </ul>
+          </section>
+
+          <section class="sec" id="c-max">
+            <h2>Designing for Max</h2>
+            <div>
+              <p>
+                The same worries kept coming up: financing terms, hidden fees, and dealership pressure. We turned them into Max Thomas, a
+                fictional buyer who kept the team focused on clarity, confidence, and practical support.
+              </p>
+            </div>
+            <div class="mx full">
+              <div>
+                <img
+                  src="images/carwise-max.webp"
+                  width="134"
+                  height="134"
+                  alt="Max, a smiling student in a plaid shirt holding a blue folder"
+                />
+                <h3>Max Thomas</h3>
+                <dl>
+                  <div>
+                    <dt>Age</dt>
+                    <dd>20</dd>
+                  </div>
+                  <div>
+                    <dt>Year</dt>
+                    <dd>Third-year student</dd>
+                  </div>
+                  <div>
+                    <dt>Location</dt>
+                    <dd>Richardson, Texas</dd>
+                  </div>
+                  <div>
+                    <dt>Home</dt>
+                    <dd>Lives off campus</dd>
+                  </div>
+                  <div>
+                    <dt>Graduating</dt>
+                    <dd>Spring 2026</dd>
+                  </div>
+                </dl>
+              </div>
+              <div>
+                <blockquote>
+                  “I’ve been thinking about buying a new car, but I’m scared I’ll end up paying too much for it, and getting scammed by the
+                  dealer.”
+                </blockquote>
+                <p>
+                  Max is a careful but anxious college student. He overthinks big decisions and tends to procrastinate. He has a part-time
+                  job, belongs to several campus organizations, and likes video games, comics, and music. He doesn’t own a car, so he
+                  depends on family and friends for rides and has missed events he was looking forward to.
+                </p>
+                <h4>What frustrates him</h4>
+                <ul class="fr2">
+                  <li>He can’t go places freely</li>
+                  <li>He feels like an inconvenience to friends and family</li>
+                  <li>He isn’t confident about dealerships</li>
+                  <li>The buying process overwhelms him</li>
+                  <li>He’s scared of being pressured or misled</li>
+                  <li>He dreads negotiating with pushy salespeople</li>
+                </ul>
+                <h4>In four words</h4>
+                <p>Anxious, ambivert, cautious, impatient</p>
+              </div>
+            </div>
+          </section>
+
+          <section class="sec">
+            <h2><span class="nb">Blue-sky</span> ideas</h2>
+            <div>
+              <p>We listed everything we wanted CarWise to do. The filled-in ideas made it into the final screens.</p>
+              <ul class="ideas">
+                <li>Sign in with a Capital One account</li>
+                <li>Salesperson reviews</li>
+                <li>Learning Center</li>
+                <li>Compare cars between dealerships</li>
+                <li>Customized recommendations</li>
+                <li>Car reviews</li>
+                <li class="no">Guest access without an account</li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="side">
+            <div>
+              <h2>Mapping the flow</h2>
+              <p>
+                New visitors answer a few money and onboarding questions. Returning visitors sign in with Capital One. Both land on a home
+                dashboard, where they can start learning or start searching.
+              </p>
+              <p>
+                Nobody gets pushed forward. If someone isn’t ready for financing or a test drive, the flow takes them back to searching.
+              </p>
+            </div>
+            <button class="shotbox pu zoomer fl" data-w="1" type="button">
+              <img
+                loading="lazy"
+                src="images/carwise-flow.webp"
+                alt="CarWise user flow: sign-in or onboarding, home dashboard, car search and Learning Center, then financing, test drive, and purchase"
+              />
+            </button>
+          </section>
+
+          <section class="sec" id="c-wire">
+            <h2>From wireframe to final screen</h2>
+            <div>
+              <p>
+                Low-fidelity wireframes let us work out structure before visual details. Keeping them simple meant we could change ideas
+                quickly, gather feedback, and refine the journey.
+              </p>
+            </div>
+            <ul class="ba full">
+              <li>
+                <div>
+                  <h3>Salesperson profile</h3>
+                  <p>
+                    Max is scared of pushy salespeople. We started with stars and review bars. The final screen adds a CarWise score, tags
+                    like Transparent and Inexperienced, and a summary of what customers say.
+                  </p>
+                </div>
+                <button type="button" class="zoomer">
+                  <img
+                    loading="lazy"
+                    src="images/carwise-wireframe-salesperson.webp"
+                    alt="Wireframe of a salesperson profile with stars, review bars and three reviews"
+                  /><span>Wireframe</span></button
+                ><button type="button" class="zoomer" data-w="1">
+                  <img
+                    loading="lazy"
+                    src="images/carwise-13-salesperson.webp"
+                    alt="Final salesperson profile for John Smith with a 7.6 out of 10 CarWise score"
+                  /><span>Final screen</span>
+                </button>
+              </li>
+              <li>
+                <div>
+                  <h3>Car details</h3>
+                  <p>
+                    The wireframe had room for a photo, reviews, and comparisons. The final screen leads with price, mileage, and an
+                    estimated loan, then shows where the price sits in the market.
+                  </p>
+                </div>
+                <button type="button" class="zoomer">
+                  <img
+                    loading="lazy"
+                    src="images/carwise-wireframe-car.webp"
+                    alt="Wireframe of a car page with a photo, review cards and comparison cards"
+                  /><span>Wireframe</span></button
+                ><button type="button" class="zoomer" data-w="1">
+                  <img loading="lazy" src="images/carwise-09-car-details.webp" alt="Final car page for a 2020 Toyota Camry LE" /><span
+                    >Final screen</span
+                  >
+                </button>
+              </li>
+              <li>
+                <div>
+                  <h3>Comparing dealerships</h3>
+                  <p>
+                    Rows of identical cars became a table. Price, mileage, and collisions sit side by side, and green marks the better
+                    number.
+                  </p>
+                </div>
+                <button type="button" class="zoomer">
+                  <img
+                    loading="lazy"
+                    src="images/carwise-wireframe-dealerships.webp"
+                    alt="Wireframe comparing cars at dealership A and dealership B"
+                  /><span>Wireframe</span></button
+                ><button type="button" class="zoomer" data-w="1">
+                  <img
+                    loading="lazy"
+                    src="images/carwise-11-compare.webp"
+                    alt="Final comparison of the same Camry at two dealerships"
+                  /><span>Final screen</span>
+                </button>
+              </li>
+              <li>
+                <div>
+                  <h3>Learning to negotiate</h3>
+                  <p>A single Negotiation Basics lesson grew into a Learning Center, sorted by before, during, and after the purchase.</p>
+                </div>
+                <button type="button" class="zoomer">
+                  <img loading="lazy" src="images/carwise-wireframe-lesson.webp" alt="Wireframe of a Negotiation Basics lesson" /><span
+                    >Wireframe</span
+                  ></button
+                ><button type="button" class="zoomer" data-w="1">
+                  <img
+                    loading="lazy"
+                    src="images/carwise-05-negotiate.webp"
+                    alt="Final Learning Center filtered to negotiating articles"
+                  /><span>Final screen</span>
+                </button>
+              </li>
+            </ul>
+          </section>
+
+          <section class="sec" id="c-brand">
+            <h2>Building the brand</h2>
+            <div>
+              <p>
+                Buyers said they needed clarity, confidence, and trust, so that’s what the brand had to feel like. Deep navy and bold red
+                bring stability, and warm gold makes it approachable. The logo also has a graduation cap on it.
+              </p>
+            </div>
+            <div class="bb full">
+              <img
+                class="ban"
+                loading="lazy"
+                src="images/carwise-banner.webp"
+                alt="CarWise logo with a graduation cap, powered by Capital One"
+              />
+              <ul class="pal">
+                <li style="background: #252160; color: #fff">Navy<small>#252160</small></li>
+                <li style="background: #ed3f36">Red<small>#ED3F36</small></li>
+                <li style="background: #faae40">Gold<small>#FAAE40</small></li>
+                <li style="background: #fcceaf; background: #fccf8c">Gold 61%<small>#FAAE40</small></li>
+                <li style="background: #8c8aaa">Navy 53%<small>#252160</small></li>
+                <li style="background: #898989">Grey<small>#898989</small></li>
+              </ul>
+              <div class="ty2">
+                <figure>
+                  <svg viewBox="0 0 297 66" style="max-width: 297px" role="img" aria-label="Montserrat">
+                    <g fill="currentColor">
+                      <path
+                        transform="translate(0.0 50) scale(0.0520 -0.0520)"
+                        d="M94 0V700H201L507 189H451L752 700H859L860 0H737L736 507H762L506 80H448L188 507H218V0Z"
+                      />
+                      <path
+                        transform="translate(49.7 50) scale(0.0520 -0.0520)"
+                        d="M322 -7Q240 -7 176 28Q112 64 75 126Q38 188 38 267Q38 347 75 408Q112 470 176 505Q240 540 322 540Q405 540 470 505Q534 470 570 409Q607 348 607 267Q607 188 570 126Q534 64 470 28Q405 -7 322 -7ZM322 100Q368 100 404 120Q440 140 460 178Q481 216 481 267Q481 319 460 356Q440 394 404 414Q368 434 323 434Q277 434 242 414Q206 394 185 356Q164 319 164 267Q164 216 185 178Q206 140 242 120Q277 100 322 100Z"
+                      />
+                      <path
+                        transform="translate(83.2 50) scale(0.0520 -0.0520)"
+                        d="M82 0V534H201V390L180 434Q208 485 262 512Q315 540 385 540Q449 540 500 515Q550 490 579 438Q608 387 608 306V0H483V290Q483 361 450 396Q416 431 356 431Q312 431 278 413Q244 395 226 360Q207 324 207 270V0Z"
+                      />
+                      <path
+                        transform="translate(118.8 50) scale(0.0520 -0.0520)"
+                        d="M283 -7Q195 -7 147 38Q99 84 99 173V652H224V176Q224 138 244 117Q263 96 298 96Q340 96 368 118L403 29Q381 11 349 2Q317 -7 283 -7ZM11 434V534H367V434Z"
+                      />
+                      <path
+                        transform="translate(140.9 50) scale(0.0520 -0.0520)"
+                        d="M247 -7Q180 -7 118 10Q57 28 21 53L69 148Q105 125 155 110Q205 95 255 95Q314 95 340 111Q367 127 367 154Q367 176 349 188Q331 199 302 205Q273 211 238 216Q202 221 166 230Q131 238 102 254Q73 271 55 299Q37 327 37 373Q37 424 66 462Q95 499 148 520Q200 540 272 540Q326 540 381 528Q436 516 472 494L424 399Q386 422 348 430Q309 439 271 439Q214 439 186 422Q159 405 159 379Q159 355 177 343Q195 331 224 324Q253 317 288 312Q324 308 359 299Q394 290 424 274Q453 259 471 231Q489 203 489 158Q489 108 460 71Q430 34 376 14Q322 -7 247 -7Z"
+                      />
+                      <path
+                        transform="translate(167.6 50) scale(0.0520 -0.0520)"
+                        d="M333 -7Q244 -7 178 28Q111 64 74 126Q38 188 38 267Q38 347 74 408Q109 470 172 505Q234 540 314 540Q392 540 453 506Q514 472 549 410Q584 348 584 264Q584 256 584 246Q583 236 582 227H137V310H516L467 284Q468 330 448 365Q428 400 394 420Q359 440 314 440Q268 440 234 420Q199 400 180 364Q160 329 160 281V261Q160 213 182 176Q204 139 244 119Q284 99 336 99Q381 99 417 113Q453 127 481 157L548 80Q512 38 458 16Q403 -7 333 -7Z"
+                      />
+                      <path
+                        transform="translate(200.0 50) scale(0.0520 -0.0520)"
+                        d="M82 0V534H201V387L187 430Q211 484 262 512Q314 540 391 540V421Q383 423 376 424Q369 424 362 424Q291 424 249 382Q207 341 207 259V0Z"
+                      />
+                      <path
+                        transform="translate(221.8 50) scale(0.0520 -0.0520)"
+                        d="M82 0V534H201V387L187 430Q211 484 262 512Q314 540 391 540V421Q383 423 376 424Q369 424 362 424Q291 424 249 382Q207 341 207 259V0Z"
+                      />
+                      <path
+                        transform="translate(243.7 50) scale(0.0520 -0.0520)"
+                        d="M411 0V108L404 131V320Q404 375 371 406Q338 436 271 436Q226 436 182 422Q139 408 109 383L60 474Q103 507 162 524Q222 540 286 540Q402 540 466 484Q529 429 529 313V0ZM243 -7Q183 -7 138 14Q93 34 68 70Q44 107 44 153Q44 198 66 234Q87 270 136 291Q185 312 266 312H421V229H275Q211 229 189 208Q167 188 167 158Q167 124 194 104Q221 84 269 84Q315 84 352 105Q388 126 404 167L425 92Q407 45 360 19Q314 -7 243 -7Z"
+                      />
+                      <path
+                        transform="translate(275.2 50) scale(0.0520 -0.0520)"
+                        d="M283 -7Q195 -7 147 38Q99 84 99 173V652H224V176Q224 138 244 117Q263 96 298 96Q340 96 368 118L403 29Q381 11 349 2Q317 -7 283 -7ZM11 434V534H367V434Z"
+                      />
+                    </g>
+                  </svg>
+                  <figcaption>Headings and buttons</figcaption>
+                </figure>
+                <figure>
+                  <svg viewBox="0 0 182 66" style="max-width: 182px" role="img" aria-label="Esteban">
+                    <g fill="currentColor">
+                      <path
+                        transform="translate(0.0 50) scale(0.0520 -0.0520)"
+                        d="M309 383Q352 383 364 422Q368 437 374 473Q378 477 392 477Q406 477 412 473Q404 412 404 356Q404 301 412 240Q408 236 392 236Q377 236 374 240Q368 274 364 288Q359 303 346 314Q333 326 309 326H198L204 131Q206 89 220 72Q233 56 270 56H405Q451 56 482 88Q514 119 544 186Q546 188 560 188Q573 188 582 179L530 -10Q403 3 264 3Q126 3 43 0Q40 3 40 18Q40 32 46 38Q82 38 97 50Q112 63 113 90L122 613Q122 640 106 652Q91 665 55 665Q48 670 48 686Q48 701 50 703Q134 700 258 700Q382 700 512 713L526 537Q522 533 506 533Q490 533 487 537Q478 600 454 622Q430 643 377 643H189L197 383Z"
+                      />
+                      <path
+                        transform="translate(31.8 50) scale(0.0520 -0.0520)"
+                        d="M236 490Q290 490 329 464Q368 439 368 401Q368 378 354 364Q341 350 320 350Q300 350 286 359Q273 368 273 382Q273 397 277 406Q281 415 281 421Q281 443 235 443Q189 443 162 423Q136 403 136 375Q136 347 162 324Q188 301 225 282Q262 263 299 242Q336 222 362 191Q388 160 388 122Q388 58 334 24Q281 -10 210 -10Q139 -10 90 23Q42 56 42 120Q42 142 55 156Q68 169 91 169Q140 169 140 135Q140 119 128 105Q116 91 116 86Q116 68 144 55Q173 42 207 42Q241 42 275 60Q309 77 309 115Q309 154 221 194Q184 210 147 228Q110 247 84 278Q59 310 59 350Q59 416 108 453Q156 490 236 490Z"
+                      />
+                      <path
+                        transform="translate(54.0 50) scale(0.0520 -0.0520)"
+                        d="M329 79Q333 75 339 64Q345 53 345 49Q345 45 344 44Q286 -10 209 -10Q88 -10 88 155Q88 160 93 418H30Q24 424 24 438Q24 451 27 454Q79 466 100 492Q122 519 131 566Q135 570 148 570Q161 570 167 566L169 470H321Q326 456 326 441Q326 426 318 418H169L173 174Q174 109 188 80Q201 52 240 52Q280 52 329 79Z"
+                      />
+                      <path
+                        transform="translate(72.6 50) scale(0.0520 -0.0520)"
+                        d="M432 59Q363 -10 260 -10Q156 -10 100 60Q44 131 44 240Q44 348 100 419Q155 490 252 490Q350 490 396 422Q443 353 443 245H132Q132 164 168 108Q203 53 269 53Q359 53 421 98Q425 95 431 84Q437 73 437 68Q437 64 432 59ZM133 297 274 296Q350 296 355 302Q356 307 356 319Q356 366 329 404Q302 442 252 442Q201 442 170 402Q138 363 133 297Z"
+                      />
+                      <path
+                        transform="translate(97.8 50) scale(0.0520 -0.0520)"
+                        d="M415 235Q415 442 278 442Q236 442 195 408Q154 374 155 334L161 123Q179 90 212 66Q245 43 277 43Q344 43 380 100Q415 156 415 235ZM110 -6Q106 -10 92 -10Q77 -10 74 -6L79 637Q79 688 -4 688Q-7 691 -7 704Q-7 718 -1 724Q37 727 62 734Q86 740 106 760Q110 764 123 764Q136 764 142 760L152 431Q211 490 300 490Q389 490 446 416Q502 341 502 234Q502 128 448 59Q395 -10 299 -10Q255 -10 214 13Q172 36 145 71Z"
+                      />
+                      <path
+                        transform="translate(126.2 50) scale(0.0520 -0.0520)"
+                        d="M240 266 309 280V305Q309 375 286 406Q262 438 207 438Q131 438 131 407Q131 401 143 388Q155 374 155 358Q155 343 142 334Q128 324 106 324Q84 324 70 337Q57 350 57 373Q57 424 106 457Q156 490 214 490Q308 490 348 450Q388 411 388 345Q388 343 384 108Q383 44 427 44Q445 44 468 54Q475 42 475 32Q475 21 473 19Q463 9 438 -0Q413 -10 385 -10Q342 -10 313 44Q250 -10 170 -10Q115 -10 77 26Q39 61 39 116Q39 171 86 208Q132 244 240 266ZM312 86 310 228 258 215Q181 196 156 176Q130 157 130 124Q130 90 148 69Q166 48 192 48Q218 48 252 60Q287 71 312 86Z"
+                      />
+                      <path
+                        transform="translate(151.2 50) scale(0.0520 -0.0520)"
+                        d="M187 403Q274 490 346 490Q419 490 460 447Q502 404 504 334L511 87Q512 59 529 48Q546 36 586 36Q591 31 591 16Q591 2 589 0L470 6L348 0Q345 3 345 16Q345 30 351 36Q389 36 406 48Q422 59 423 87L427 316Q428 366 400 397Q372 428 322 428Q286 428 247 398Q234 388 216 371Q197 354 193 351L201 87Q202 59 218 48Q234 36 272 36Q277 31 277 16Q277 2 275 0L160 6L33 0Q30 3 30 16Q30 30 36 36Q76 36 94 48Q113 59 113 87L116 367Q116 395 98 406Q79 418 38 418Q35 421 35 434Q35 448 41 454Q45 454 60 456Q75 458 79 458Q83 459 94 462Q106 464 112 468Q132 479 140 486Q147 494 160 494Q173 494 179 490Z"
+                      />
+                    </g>
+                  </svg>
+                  <figcaption>Body text and forms</figcaption>
+                </figure>
+                <figure>
+                  <div class="icn">
+                    <svg
+                      class="lucide lucide-car-front"
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="m21 8-2 2-1.5-3.7A2 2 0 0 0 15.646 5H8.4a2 2 0 0 0-1.903 1.257L5 10 3 8" />
+                      <path d="M7 14h.01" />
+                      <path d="M17 14h.01" />
+                      <rect width="18" height="8" x="3" y="10" rx="2" />
+                      <path d="M5 18v2" />
+                      <path d="M19 18v2" /></svg
+                    ><svg
+                      class="lucide lucide-key-round"
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z"
+                      />
+                      <circle cx="16.5" cy="7.5" r=".5" fill="currentColor" /></svg
+                    ><svg
+                      class="lucide lucide-heart-pulse"
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"
+                      />
+                      <path d="M3.22 13H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27" /></svg
+                    ><svg
+                      class="lucide lucide-bookmark"
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M17 3a2 2 0 0 1 2 2v15a1 1 0 0 1-1.496.868l-4.512-2.578a2 2 0 0 0-1.984 0l-4.512 2.578A1 1 0 0 1 5 20V5a2 2 0 0 1 2-2z"
+                      /></svg
+                    ><svg
+                      class="lucide lucide-map-pin"
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+                      <circle cx="12" cy="10" r="3" /></svg
+                    ><svg
+                      class="lucide lucide-circle-gauge"
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M15.6 2.7a10 10 0 1 0 5.7 5.7" />
+                      <circle cx="12" cy="12" r="2" />
+                      <path d="M13.4 10.6 19 5" /></svg
+                    ><svg
+                      class="lucide lucide-clipboard-check"
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <rect width="8" height="4" x="8" y="2" rx="1" ry="1" />
+                      <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" />
+                      <path d="m9 14 2 2 4-4" />
+                    </svg>
+                  </div>
+                  <figcaption>Lucide icons, for simple shapes people recognize</figcaption>
+                </figure>
+              </div>
+            </div>
+          </section>
+
+          <section class="sec" id="c-walk">
+            <h2>Try the prototype</h2>
+            <div>
+              <p>
+                Follow Max from logging in to booking a test drive. Tap the outlined button on each screen, or use Next. Some screens
+                scroll.
+              </p>
+            </div>
+            <div class="walk full" id="walk">
+              <div class="chs" role="group" aria-label="Parts of the prototype">
+                <button type="button" data-c="0" aria-current="true">Get started</button><button type="button" data-c="1">Learn</button
+                ><button type="button" data-c="2">Find a car</button><button type="button" data-c="3">Check the dealer</button
+                ><button type="button" data-c="4">Pre-qualify</button><button type="button" data-c="5">Book a test drive</button>
+              </div>
+              <div class="wins">
+                <figure class="scr on" data-c="0" data-p="Use Google, Capital One, or an account of your own.">
+                  <div class="win" tabindex="0" role="group" aria-label="Log in screen">
+                    <div>
+                      <img
+                        loading="lazy"
+                        width="1298"
+                        height="835"
+                        src="images/carwise-01-login.webp"
+                        alt="CarWise screen: Log in. Use Google, Capital One, or an account of your own."
+                      /><button
+                        type="button"
+                        class="hot2"
+                        aria-label="Go to Sign up"
+                        style="left: 26.27%; top: 94.13%; width: 6.01%; height: 5.03%"
+                      ></button>
+                    </div>
+                  </div>
+                </figure>
+                <figure class="scr" data-c="0" data-p="Max joins with just the basics.">
+                  <div class="win" tabindex="0" role="group" aria-label="Sign up screen">
+                    <div>
+                      <img
+                        loading="lazy"
+                        width="1294"
+                        height="836"
+                        src="images/carwise-02-sign-up.webp"
+                        alt="CarWise screen: Sign up. Max joins with just the basics."
+                      /><button
+                        type="button"
+                        class="hot2"
+                        aria-label="Go to Home"
+                        style="left: 56.72%; top: 83.37%; width: 29.13%; height: 4.67%"
+                      ></button>
+                    </div>
+                  </div>
+                </figure>
+                <figure class="scr" data-c="0" data-p="Two ways in: plan first in the Learning Center, or jump right into cars.">
+                  <div class="win" tabindex="0" role="group" aria-label="Home screen">
+                    <div>
+                      <img
+                        loading="lazy"
+                        width="1297"
+                        height="1528"
+                        src="images/carwise-03-home.webp"
+                        alt="CarWise screen: Home. Two ways in: plan first in the Learning Center, or jump right into cars."
+                      /><button
+                        type="button"
+                        class="hot2"
+                        aria-label="Go to Learning Center"
+                        style="left: 13.65%; top: 77.49%; width: 28.22%; height: 3.86%"
+                      ></button>
+                    </div>
+                  </div>
+                </figure>
+                <figure class="scr" data-c="1" data-p="Articles are sorted by before, during, and after the purchase.">
+                  <div class="win" tabindex="0" role="group" aria-label="Learning Center screen">
+                    <div>
+                      <img
+                        loading="lazy"
+                        width="931"
+                        height="898"
+                        src="images/carwise-04-learning-center.webp"
+                        alt="CarWise screen: Learning Center. Articles are sorted by before, during, and after the purchase."
+                      /><button
+                        type="button"
+                        class="hot2"
+                        aria-label="Go to Negotiation help"
+                        style="left: 37.27%; top: 22.05%; width: 23.63%; height: 6.46%"
+                      ></button>
+                    </div>
+                  </div>
+                </figure>
+                <figure
+                  class="scr"
+                  data-c="1"
+                  data-p="One tap narrows it to negotiating, where people told us they didn’t know how to respond."
+                >
+                  <div class="win" tabindex="0" role="group" aria-label="Negotiation help screen">
+                    <div>
+                      <img
+                        loading="lazy"
+                        width="931"
+                        height="898"
+                        src="images/carwise-05-negotiate.webp"
+                        alt="CarWise screen: Negotiation help. One tap narrows it to negotiating, where people told us they didn’t know how to respond."
+                      /><button
+                        type="button"
+                        class="hot2"
+                        aria-label="Go to Browse cars"
+                        style="left: 64.23%; top: 2.67%; width: 19.98%; height: 4.01%"
+                      ></button>
+                    </div>
+                  </div>
+                </figure>
+                <figure class="scr" data-c="2" data-p="Lots of filters, and a plain-language deal rating on every car.">
+                  <div class="win" tabindex="0" role="group" aria-label="Browse cars screen">
+                    <div>
+                      <img
+                        loading="lazy"
+                        width="926"
+                        height="934"
+                        src="images/carwise-06-browse.webp"
+                        alt="CarWise screen: Browse cars. Lots of filters, and a plain-language deal rating on every car."
+                      /><button
+                        type="button"
+                        class="hot2"
+                        aria-label="Go to Not sure what to look for?"
+                        style="left: 67.6%; top: 11.56%; width: 18.68%; height: 2.57%"
+                      ></button>
+                    </div>
+                  </div>
+                </figure>
+                <figure class="scr" data-c="2" data-p="Say what the car is for, and CarWise takes it from there.">
+                  <div class="win" tabindex="0" role="group" aria-label="Not sure what to look for? screen">
+                    <div>
+                      <img
+                        loading="lazy"
+                        width="825"
+                        height="480"
+                        src="images/carwise-07-quiz.webp"
+                        alt="CarWise screen: Not sure what to look for?. Say what the car is for, and CarWise takes it from there."
+                      /><button
+                        type="button"
+                        class="hot2"
+                        aria-label="Go to Recommendations"
+                        style="left: 42.91%; top: 83.75%; width: 25.7%; height: 7.29%"
+                      ></button>
+                    </div>
+                  </div>
+                </figure>
+                <figure class="scr" data-c="2" data-p="Max picked school and fun, so the list changes to match.">
+                  <div class="win" tabindex="0" role="group" aria-label="Recommendations screen">
+                    <div>
+                      <img
+                        loading="lazy"
+                        width="956"
+                        height="945"
+                        src="images/carwise-08-recommendations.webp"
+                        alt="CarWise screen: Recommendations. Max picked school and fun, so the list changes to match."
+                      /><button
+                        type="button"
+                        class="hot2"
+                        aria-label="Go to Car details"
+                        style="left: 26.05%; top: 19.68%; width: 35.56%; height: 39.26%"
+                      ></button>
+                    </div>
+                  </div>
+                </figure>
+                <figure class="scr" data-c="2" data-p="Price, mileage, estimated loan, and history in one place.">
+                  <div class="win" tabindex="0" role="group" aria-label="Car details screen">
+                    <div>
+                      <img
+                        loading="lazy"
+                        width="1084"
+                        height="1366"
+                        src="images/carwise-09-car-details.webp"
+                        alt="CarWise screen: Car details. Price, mileage, estimated loan, and history in one place."
+                      /><button
+                        type="button"
+                        class="hot2"
+                        aria-label="Go to Car reviews"
+                        style="left: 52.21%; top: 7.47%; width: 8.86%; height: 2.05%"
+                      ></button>
+                    </div>
+                  </div>
+                </figure>
+                <figure class="scr" data-c="2" data-p="Expert and owner reviews sit on the same page.">
+                  <div class="win" tabindex="0" role="group" aria-label="Car reviews screen">
+                    <div>
+                      <img
+                        loading="lazy"
+                        width="818"
+                        height="1026"
+                        src="images/carwise-10-car-reviews.webp"
+                        alt="CarWise screen: Car reviews. Expert and owner reviews sit on the same page."
+                      /><button
+                        type="button"
+                        class="hot2"
+                        aria-label="Go to Compare dealerships"
+                        style="left: 63.57%; top: 7.21%; width: 18.22%; height: 2.73%"
+                      ></button>
+                    </div>
+                  </div>
+                </figure>
+                <figure class="scr" data-c="3" data-p="The same car at two dealerships, side by side.">
+                  <div class="win" tabindex="0" role="group" aria-label="Compare dealerships screen">
+                    <div>
+                      <img
+                        loading="lazy"
+                        width="820"
+                        height="876"
+                        src="images/carwise-11-compare.webp"
+                        alt="CarWise screen: Compare dealerships. The same car at two dealerships, side by side."
+                      /><button
+                        type="button"
+                        class="hot2"
+                        aria-label="Go to Dealership score"
+                        style="left: 26.59%; top: 41.1%; width: 31.59%; height: 4.68%"
+                      ></button>
+                    </div>
+                  </div>
+                </figure>
+                <figure class="scr" data-c="3" data-p="Each dealership is rated on knowledge, pressure, pricing, and transparency.">
+                  <div class="win" tabindex="0" role="group" aria-label="Dealership score screen">
+                    <div>
+                      <img
+                        loading="lazy"
+                        width="825"
+                        height="1049"
+                        src="images/carwise-12-dealership.webp"
+                        alt="CarWise screen: Dealership score. Each dealership is rated on knowledge, pressure, pricing, and transparency."
+                      /><button
+                        type="button"
+                        class="hot2"
+                        aria-label="Go to Salesperson profile"
+                        style="left: 6.18%; top: 61.68%; width: 19.76%; height: 17.25%"
+                      ></button>
+                    </div>
+                  </div>
+                </figure>
+                <figure class="scr" data-c="3" data-p="Max can read about a salesperson before ever meeting them.">
+                  <div class="win" tabindex="0" role="group" aria-label="Salesperson profile screen">
+                    <div>
+                      <img
+                        loading="lazy"
+                        width="818"
+                        height="783"
+                        src="images/carwise-13-salesperson.webp"
+                        alt="CarWise screen: Salesperson profile. Max can read about a salesperson before ever meeting them."
+                      /><button
+                        type="button"
+                        class="hot2"
+                        aria-label="Go to Dealership info"
+                        style="left: 83.13%; top: 9.58%; width: 14.43%; height: 3.32%"
+                      ></button>
+                    </div>
+                  </div>
+                </figure>
+                <figure class="scr" data-c="3" data-p="Hours, amenities, services, and languages spoken.">
+                  <div class="win" tabindex="0" role="group" aria-label="Dealership info screen">
+                    <div>
+                      <img
+                        loading="lazy"
+                        width="824"
+                        height="790"
+                        src="images/carwise-14-dealership-info.webp"
+                        alt="CarWise screen: Dealership info. Hours, amenities, services, and languages spoken."
+                      />
+                    </div>
+                  </div>
+                </figure>
+                <figure
+                  class="scr"
+                  data-c="4"
+                  data-p="It says what you’ll need, how long it takes, and that your credit score isn’t affected."
+                >
+                  <div class="win" tabindex="0" role="group" aria-label="Get pre-qualified screen">
+                    <div>
+                      <img
+                        loading="lazy"
+                        width="822"
+                        height="654"
+                        src="images/carwise-15-pre-qualify.webp"
+                        alt="CarWise screen: Get pre-qualified. It says what you’ll need, how long it takes, and that your credit score isn’t affected."
+                      /><button
+                        type="button"
+                        class="hot2"
+                        aria-label="Go to Step 1: Basics"
+                        style="left: 41.12%; top: 85.32%; width: 17.52%; height: 7.8%"
+                      ></button>
+                    </div>
+                  </div>
+                </figure>
+                <figure class="scr" data-c="4" data-p="One question to start, with progress along the top.">
+                  <div class="win" tabindex="0" role="group" aria-label="Step 1: Basics screen">
+                    <div>
+                      <img
+                        loading="lazy"
+                        width="823"
+                        height="745"
+                        src="images/carwise-16-step-1-basics.webp"
+                        alt="CarWise screen: Step 1: Basics. One question to start, with progress along the top."
+                      /><button
+                        type="button"
+                        class="hot2"
+                        aria-label="Go to Step 2: Personal"
+                        style="left: 41.19%; top: 89.13%; width: 17.5%; height: 6.85%"
+                      ></button>
+                    </div>
+                  </div>
+                </figure>
+                <figure class="scr" data-c="4" data-p="The long form is split into short steps.">
+                  <div class="win" tabindex="0" role="group" aria-label="Step 2: Personal screen">
+                    <div>
+                      <img
+                        loading="lazy"
+                        width="825"
+                        height="929"
+                        src="images/carwise-17-step-2-personal.webp"
+                        alt="CarWise screen: Step 2: Personal. The long form is split into short steps."
+                      /><button
+                        type="button"
+                        class="hot2"
+                        aria-label="Go to Step 3: Residence"
+                        style="left: 41.33%; top: 87.84%; width: 17.45%; height: 5.49%"
+                      ></button>
+                    </div>
+                  </div>
+                </figure>
+                <figure class="scr" data-c="4" data-p="Then where Max lives.">
+                  <div class="win" tabindex="0" role="group" aria-label="Step 3: Residence screen">
+                    <div>
+                      <img
+                        loading="lazy"
+                        width="825"
+                        height="848"
+                        src="images/carwise-18-step-3-residence.webp"
+                        alt="CarWise screen: Step 3: Residence. Then where Max lives."
+                      /><button
+                        type="button"
+                        class="hot2"
+                        aria-label="Go to Step 4: Review"
+                        style="left: 41.21%; top: 83.73%; width: 17.45%; height: 5.9%"
+                      ></button>
+                    </div>
+                  </div>
+                </figure>
+                <figure class="scr" data-c="4" data-p="Before anything is shared, CarWise spells out what Max is agreeing to.">
+                  <div class="win" tabindex="0" role="group" aria-label="Step 4: Review screen">
+                    <div>
+                      <img
+                        loading="lazy"
+                        width="825"
+                        height="1010"
+                        src="images/carwise-19-step-4-review.webp"
+                        alt="CarWise screen: Step 4: Review. Before anything is shared, CarWise spells out what Max is agreeing to."
+                      /><button
+                        type="button"
+                        class="hot2"
+                        aria-label="Go to The offer"
+                        style="left: 30.79%; top: 83.76%; width: 17.45%; height: 4.95%"
+                      ></button>
+                    </div>
+                  </div>
+                </figure>
+                <figure class="scr" data-c="4" data-p="Real numbers in plain language. Picking a loan length shows the monthly payment.">
+                  <div class="win" tabindex="0" role="group" aria-label="The offer screen">
+                    <div>
+                      <img
+                        loading="lazy"
+                        width="825"
+                        height="1250"
+                        src="images/carwise-20-offer.webp"
+                        alt="CarWise screen: The offer. Real numbers in plain language. Picking a loan length shows the monthly payment."
+                      /><button
+                        type="button"
+                        class="hot2"
+                        aria-label="Go to Schedule a test drive"
+                        style="left: 12.12%; top: 91.2%; width: 46.55%; height: 4%"
+                      ></button>
+                    </div>
+                  </div>
+                </figure>
+                <figure class="scr" data-c="5" data-p="Pick a person, a date, and a time, all before visiting.">
+                  <div class="win" tabindex="0" role="group" aria-label="Schedule a test drive screen">
+                    <div>
+                      <img
+                        loading="lazy"
+                        width="825"
+                        height="2300"
+                        src="images/carwise-21-test-drive.webp"
+                        alt="CarWise screen: Schedule a test drive. Pick a person, a date, and a time, all before visiting."
+                      /><button
+                        type="button"
+                        class="hot2"
+                        aria-label="Go to Confirmed"
+                        style="left: 26.55%; top: 95.04%; width: 46.55%; height: 2.17%"
+                      ></button>
+                    </div>
+                  </div>
+                </figure>
+                <figure class="scr" data-c="5" data-p="Everything’s booked, with a button to cancel or reschedule.">
+                  <div class="win" tabindex="0" role="group" aria-label="Confirmed screen">
+                    <div>
+                      <img
+                        loading="lazy"
+                        width="825"
+                        height="1048"
+                        src="images/carwise-22-confirmed.webp"
+                        alt="CarWise screen: Confirmed. Everything’s booked, with a button to cancel or reschedule."
+                      />
+                    </div>
+                  </div>
+                </figure>
+              </div>
+              <div class="cap">
+                <div aria-live="polite">
+                  <p class="n" id="wkN">1 of 22</p>
+                  <h3 id="wkT">Log in</h3>
+                  <p id="wkP">Use Google, Capital One, or an account of your own.</p>
+                </div>
+                <div class="go">
+                  <button type="button" id="wkB" disabled>Back</button><button type="button" class="nx" id="wkX">Next</button
+                  ><button type="button" class="zz" id="wkZ">Enlarge</button>
+                </div>
+              </div>
+            </div>
+            <div class="full">
+              <h3 id="vidH" style="margin-top: 18px">Watch the walkthrough</h3>
+              <div class="vid2" id="vid" data-pv="">
+                <button type="button" id="vidB" aria-label="Play the CarWise walkthrough video">
+                  <img loading="lazy" src="images/carwise-03-home.webp" alt="" /><span
+                    ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.500v15l12.500-7.500z" fill="currentColor" /></svg>Play
+                    video</span
+                  >
+                </button>
+              </div>
+              <p class="small" style="margin-top: 18px">
+                CarWise is a student concept, not a live financing service. Max and his details are made up. The wireframes, user flow, and
+                some screens were redrawn at higher quality for this page.
+              </p>
+            </div>
+          </section>
+
+          <section class="sec">
+            <h2>What I took away</h2>
+            <div>
+              <p>
+                First-time buyers need emotional support alongside financial information. Their stories moved us toward guidance people can
+                understand and use before they visit a dealership.
+              </p>
+              <p>Next, I’d test the prototype with first-time buyers and use their feedback to refine the flow.</p>
+            </div>
+          </section>
+
+          <a class="next" href="#finch"
+            ><b>Next: Finch redesign</b
+            ><svg viewBox="0 0 44 44" aria-hidden="true">
+              <path
+                d="M6 22H37M24 9L37 22L24 35"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              /></svg
+          ></a>
+        </div>
+      </article>
+
+      <!-- ============ CASE STUDIES ============ -->
+      <section class="wrap" data-view="case-studies" data-tab="work" data-title="Case studies by Urwah Alpial">
+        <div class="in">
+          <header class="bar">
+            <a class="back" href="#home" aria-label="Back home"
+              ><svg viewBox="0 0 44 44" aria-hidden="true">
+                <path
+                  d="M36 22H9M21 10L9 22L21 34"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="4"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                /></svg
+            ></a>
+            <h1 tabindex="-1">Case studies</h1>
+          </header>
+          <div class="col">
+            <a class="proj" href="#carwise"
+              ><span class="cover"
+                ><span class="half wt"><img src="images/carwise-brand.webp" alt="" /></span
+                ><span class="half pu"
+                  ><img class="w1" src="images/carwise-signup.webp" alt="" /><img
+                    class="w2"
+                    src="images/carwise-login.webp"
+                    alt="CarWise login and sign-up screens" /></span></span
+              ><span class="line"><b>CarWise, powered by Capital One</b><span>2025</span></span
+              ><span class="trio"
+                ><span><b>The question</b>Why does buying a first car feel so confusing?</span
+                ><span><b>The research</b>110 survey responses and 5 interviews</span
+                ><span><b>The result</b>A Figma prototype you can click through, from a UT Dallas team capstone</span></span
+              ></a
+            >
+            <a class="proj" href="#finch"
+              ><span class="cover"
+                ><span class="half" style="background: #ffd23f; color: #14264f"
+                  ><span
+                    class="nm"
+                    style="font-family: &quot;M PLUS Rounded 1c&quot;, sans-serif; font-weight: 800; letter-spacing: -0.04em"
+                    >Finch<br />redesign</span
+                  ></span
+                ><span class="half"
+                  ><img
+                    src="images/finch-phones.webp"
+                    alt="Two Finch concept screens on a blue sky"
+                    style="width: 100%; height: 100%; object-fit: cover" /></span></span
+              ><span class="line"><b>Finch, a quieter home screen</b><span>2026</span></span
+              ><span class="trio"
+                ><span><b>The question</b>How can a self-care app feel doable on a low-energy day?</span
+                ><span><b>The research</b>A published study, reviews, critiques, and app guides</span
+                ><span><b>The result</b>Wireframes, final screens, and a prototype you can tap</span></span
+              ></a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ SIDE QUESTS ============ -->
+      <section class="wrap" data-view="side-quests" data-tab="work" data-title="Side quests by Urwah Alpial">
+        <div class="in">
+          <header class="bar">
+            <a class="back" href="#home" aria-label="Back home"
+              ><svg viewBox="0 0 44 44" aria-hidden="true">
+                <path
+                  d="M36 22H9M21 10L9 22L21 34"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="4"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                /></svg
+            ></a>
+            <h1 tabindex="-1">Side quests</h1>
+          </header>
+          <div class="col">
+            <button class="proj" type="button" data-zoom="q-isl">
+              <span class="cover"
+                ><span class="half pu"
+                  ><span class="nm">Islamabad<br />2024</span></span
+                ><span class="half pk art"
+                  ><img
+                    id="q-isl"
+                    src="images/islamabad-poster.webp"
+                    alt="Islamabad 2024 poster: line drawing of the Faisal Mosque with flowers above it and Olympic rings below" /></span></span
+              ><span class="line"><b>Islamabad 2024</b><span>Poster</span></span>
+            </button>
+            <button class="proj" type="button" data-zoom="q-contact">
+              <span class="cover"
+                ><span class="half pu art"
+                  ><img
+                    id="q-contact"
+                    src="images/contact-poster.webp"
+                    alt="Contact poster with a blue brain, wifi and bluetooth symbols" /></span
+                ><span class="half outl"><span class="nm">Contact</span></span></span
+              ><span class="line"><b>Contact</b><span>Poster</span></span>
+            </button>
+            <button class="proj" type="button" data-zoom="q-spca">
+              <span class="cover"
+                ><span class="half pk"
+                  ><span class="nm">Adopt,<br />don’t shop</span></span
+                ><span class="half pu art"
+                  ><img id="q-spca" src="images/spca-poster.webp" alt="SPCA pet adoption poster at a bus stop" /></span></span
+              ><span class="line"><b>SPCA adoption poster</b><span>Poster</span></span>
+            </button>
+            <button class="proj" type="button" data-zoom="q-summer">
+              <span class="cover"
+                ><span class="half pk art"
+                  ><img id="q-summer" src="images/summer-24.webp" alt="Comic-style pink and black summer event graphic" /></span
+                ><span class="half pu"
+                  ><span class="nm">Summer<br />24</span></span
+                ></span
+              ><span class="line"><b>Summer 24</b><span>Event graphic</span></span>
+            </button>
+            <button class="proj" type="button" data-zoom="q-moon">
+              <span class="cover"
+                ><span class="half outl"><span class="nm">Moon</span></span
+                ><span class="half pk art"
+                  ><img
+                    id="q-moon"
+                    src="images/moon.webp"
+                    alt="Ink drawing of a striped crescent moon with clouds and stars" /></span></span
+              ><span class="line"><b>Moon</b><span>Illustration</span></span>
+            </button>
+            <button class="proj" type="button" data-zoom="q-rx">
+              <span class="cover"
+                ><span class="half pu art"
+                  ><img
+                    id="q-rx"
+                    src="images/prescription.webp"
+                    alt="Ink drawing of a pill bottle with tiny people among the pills" /></span
+                ><span class="half pk"><span class="nm" style="font-size: 6.7cqw">Prescription</span></span></span
+              ><span class="line"><b>Prescription</b><span>Illustration</span></span>
+            </button>
+            <button class="proj" type="button" data-zoom="q-eid">
+              <span class="cover"
+                ><span class="half pu art"
+                  ><img
+                    id="q-eid"
+                    src="images/eid-mubarak.webp"
+                    alt="Little Leaders Montessori Eid graphic with children holding their Eid cards, faces covered by flowers" /></span
+                ><span class="half pk"
+                  ><span class="nm">Eid<br />Mubarak</span></span
+                ></span
+              ><span class="line"><b>Eid Mubarak</b><span>Holiday graphic</span></span>
+            </button>
+            <div class="proj">
+              <span class="cover"
+                ><span class="half pk"
+                  ><span class="nm">Breaking<br />Barriers</span></span
+                ><span class="half outl"
+                  ><svg viewBox="0 0 500 400" role="img" aria-label="The letters A B C in English and the first three letters in Urdu">
+                    <g fill="#ffc4dd">
+                      <text x="70" y="146" font-size="132" font-weight="700" textLength="360" lengthAdjust="spacing">ABC</text>
+                    </g>
+                    <g fill="#cdb9ff">
+                      <path
+                        transform="translate(398 306) scale(0.135)"
+                        d="M119 -101 94 -107Q99 -127 105 -180Q111 -232 115 -323L127 -594Q129 -646 133 -685Q137 -724 146 -759Q154 -794 170 -834Q186 -874 211 -928L235 -920Q228 -898 220 -848Q213 -797 208 -706L192 -414Q188 -336 170 -256Q151 -175 119 -101Z"
+                      />
+                      <path
+                        transform="translate(231 306) scale(0.135)"
+                        d="M577 350Q556 328 542 315Q527 302 515 292Q503 281 488 271V262Q495 251 508 236Q520 220 535 204Q550 188 562 176Q575 163 581 159H591Q631 185 652 206Q674 226 674 248Q674 271 648 298Q623 324 585 350ZM378 24Q311 24 252 14Q192 4 147 -20Q102 -43 76 -84Q51 -126 51 -189Q51 -264 81 -361L114 -356Q113 -347 112 -338Q111 -329 111 -313Q112 -269 132 -242Q153 -215 195 -202Q235 -190 292 -184Q349 -179 424 -179Q503 -179 582 -188Q662 -198 736 -215Q809 -232 872 -254Q934 -275 978 -299Q1018 -319 1046 -344Q1073 -369 1094 -398Q1114 -427 1130 -461L1158 -455Q1138 -369 1106 -301Q1075 -233 1035 -187Q997 -144 940 -110Q883 -76 814 -50Q745 -25 670 -8Q595 8 520 16Q445 24 378 24Z"
+                      />
+                      <path
+                        transform="translate(57 306) scale(0.135)"
+                        d="M502 362Q479 340 464 326Q450 313 439 303Q428 293 413 283V273Q420 263 433 248Q446 232 460 216Q475 200 488 188Q500 175 506 171H516Q542 187 558 200Q574 213 584 225Q598 208 612 193Q626 178 638 167Q649 156 654 153H664Q704 178 726 198Q747 219 747 242Q747 265 722 292Q696 318 659 344H651Q645 336 638 330Q630 323 619 313Q608 303 588 287Q569 320 511 362ZM578 501Q564 486 550 474Q537 462 524 451Q512 440 499 430V422Q512 404 528 386Q545 369 560 354Q576 340 585 334H593Q621 353 642 374Q664 395 664 414Q664 431 646 450Q628 470 586 501ZM378 24Q311 24 252 14Q192 4 147 -20Q102 -43 76 -84Q51 -126 51 -189Q51 -264 81 -361L114 -356Q113 -347 112 -338Q111 -329 111 -313Q112 -269 132 -242Q153 -215 195 -202Q235 -190 292 -184Q349 -179 424 -179Q503 -179 582 -188Q662 -198 736 -215Q809 -232 872 -254Q934 -275 978 -299Q1018 -319 1046 -344Q1073 -369 1094 -398Q1114 -427 1130 -461L1158 -455Q1138 -369 1106 -301Q1075 -233 1035 -187Q997 -144 940 -110Q883 -76 814 -50Q745 -25 670 -8Q595 8 520 16Q445 24 378 24Z"
+                      />
+                    </g></svg></span></span
+              ><span class="line"><b>Breaking Barriers</b><span>Website and social media</span></span>
+            </div>
+            <button class="proj" type="button" data-zoom="q-sched">
+              <span class="cover"
+                ><span class="half pk art"
+                  ><img
+                    id="q-sched"
+                    src="images/little-leaders-schedule.webp"
+                    alt="Little Leaders Montessori virtual class schedule" /></span
+                ><span class="half pu"
+                  ><span class="nm">Little<br />Leaders</span></span
+                ></span
+              ><span class="line"><b>Little Leaders Montessori</b><span>Class schedule</span></span>
+            </button>
+            <button class="proj" type="button" data-zoom="q-ehr">
+              <span class="cover one pu"
+                ><span class="nm">Practice EHR</span
+                ><img id="q-ehr" src="images/practice-ehr.svg" alt="Practice EHR patient search screen with sample data" /></span
+              ><span class="line"><b>Practice EHR</b><span>UX/UI design</span></span>
+            </button>
+            <button class="proj" type="button" data-zoom="q-space">
+              <span class="cover"
+                ><span class="half pu"
+                  ><span class="nm">Spaced<br />Out</span></span
+                ><span class="half pk art"
+                  ><img
+                    id="q-space"
+                    src="images/spaced-out-poster.webp"
+                    alt="Spaced Out poster: purple line-drawn mountains under a field of planets" /></span></span
+              ><span class="line"><b>Spaced Out</b><span>Poster</span></span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ FINCH CASE STUDY ============ -->
+      <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+        <defs>
+          <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+            <feTurbulence type="fractalNoise" baseFrequency=".022" numOctaves="2" seed="4" />
+            <feDisplacementMap in="SourceGraphic" scale="4.5" />
+          </filter>
+          <g id="skp">
+            <path d="M24 14H176A14 14 0 0 1 190 28V332A14 14 0 0 1 176 346H24A14 14 0 0 1 10 332V28A14 14 0 0 1 24 14Z" fill="#fff" />
+            <path d="M78 27H122" stroke-width="4" />
+          </g>
+        </defs>
+      </svg>
+      <article class="fx" data-view="finch" data-tab="work" data-title="Finch redesign case study by Urwah Alpial">
+        <header class="fx-hero">
+          <div class="fx-in">
+            <div>
+              <a class="fx-back" href="#case-studies"
+                ><svg viewBox="0 0 44 44" aria-hidden="true">
+                  <path
+                    d="M36 22H9M21 10L9 22L21 34"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  /></svg
+                >Case studies</a
+              >
+              <h1 tabindex="-1">Finch, a quieter home screen</h1>
+              <p>
+                A concept redesign of the Finch <span style="white-space: nowrap">self-care</span> app for the days when you don’t have much
+                energy.
+              </p>
+            </div>
+            <div class="fx-sky">
+              <svg viewBox="0 0 600 640" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+                <circle cx="300" cy="330" r="265" fill="#ffe891" />
+                <g fill="#fff">
+                  <use href="#cld" x="-30" y="80" width="170" height="84" />
+                  <use href="#cld" x="478" y="210" width="180" height="89" />
+                </g>
+                <path d="M0 500C130 440 240 540 370 498C470 466 540 470 600 486V640H0Z" fill="#4f9cf5" />
+              </svg>
+              <div class="ph"><div class="fr" data-s="in"></div></div>
+            </div>
+          </div>
+        </header>
+
+        <section class="fx-open fx-b">
+          <div class="fx-in">
+            <p class="big">
+              Finch helps people take care of themselves. But its home screen asks for a lot of attention on the days people have the least
+              to give. So I asked one question first, and let the answer decide the rest of the day.
+            </p>
+            <p class="facts">
+              This is a personal concept, and it isn’t affiliated with Finch. It’s based on a published study, reviews, and design
+              critiques, and it hasn’t been tested with users yet.
+            </p>
+            <div class="fx-go">
+              <button type="button" data-j="f-research">Research</button><button type="button" data-j="f-ideas">Ideas</button
+              ><button type="button" data-j="f-wire">Wireframes</button><button type="button" data-j="f-proto">Try the prototype</button
+              ><button type="button" data-j="f-final">All the screens</button>
+            </div>
+          </div>
+        </section>
+
+        <div class="fx-day">
+          <div>
+            <section class="fx-st">
+              <div class="fx-in">
+                <div>
+                  <time>7:40 in the morning</time>
+                  <h2>It asks before it shows</h2>
+                  <p>Finch opens with one question: how much energy do you have today? No list, no pop-ups, nothing to catch up on.</p>
+                </div>
+                <div class="ph" style="background: #ffe9a3"><div class="fr" data-s="in"></div></div>
+              </div>
+            </section>
+            <section class="fx-st">
+              <div class="fx-in">
+                <div>
+                  <time>7:41</time>
+                  <h2>A little is enough</h2>
+                  <p>“A little” shows one goal. “Some” shows three, and “Plenty” shows them all. The rest is always one tap away.</p>
+                </div>
+                <div class="ph" style="background: #d3eaff"><div class="fr" data-s="little"></div></div>
+              </div>
+            </section>
+            <section class="fx-st">
+              <div class="fx-in">
+                <div>
+                  <time>7:45</time>
+                  <h2>One calm response</h2>
+                  <p>Finish a goal and the cloud slides away from the sun. That’s the whole celebration. You can close the app.</p>
+                </div>
+                <div class="ph" style="background: #a9d5ff"><div class="fr" data-s="done"></div></div>
+              </div>
+            </section>
+            <section class="fx-st">
+              <div class="fx-in">
+                <div>
+                  <time>Whenever</time>
+                  <h2>Everything else can wait</h2>
+                  <p>Shops, journeys, and friends all live in Explore. They’re still there, but they wait until you go looking.</p>
+                </div>
+                <div class="ph" style="background: #7cc2ff"><div class="fr" data-s="explore"></div></div>
+              </div>
+            </section>
+            <section class="fx-st">
+              <div class="fx-in">
+                <div>
+                  <time>9:00 at night</time>
+                  <h2>Rewards come once</h2>
+                  <p>The evening recap gathers everything from the day in one place. Then the sun goes down, and so does the phone.</p>
+                </div>
+                <div class="ph" style="background: #0e1c42"><div class="fr" data-s="night"></div></div>
+              </div>
+            </section>
+          </div>
+          <div class="fx-pin" aria-hidden="true">
+            <div class="fx-in">
+              <div class="s" style="background: #ffe9a3">
+                <div class="fr on" data-s="in" data-c="#ffe9a3"></div>
+                <div class="fr" data-s="little" data-c="#d3eaff"></div>
+                <div class="fr" data-s="done" data-c="#a9d5ff"></div>
+                <div class="fr" data-s="explore" data-c="#7cc2ff"></div>
+                <div class="fr" data-s="night" data-c="#0e1c42"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <section class="fx-b">
+          <div class="fx-in fx-2">
+            <div>
+              <h2>Why Finch</h2>
+              <p>
+                Finch turns self-care into looking after a small pet. You finish real goals, and your pet grows with you. That’s the part
+                people love, so I wanted to protect it.
+              </p>
+              <p>
+                I was more interested in the hard days. If you open the app with almost nothing left, a long list and a busy screen can feel
+                like one more thing to manage.
+              </p>
+              <p>
+                I read Finch’s guide for new users to map the basic loop. The home screen also leads to quests, a shop, friends, and
+                seasonal events.
+              </p>
+            </div>
+            <ol class="fx-loop" aria-label="How Finch works today">
+              <li>You finish a goal in real life</li>
+              <li>Your pet gains energy</li>
+              <li>It goes on an adventure</li>
+              <li>It comes back with a story</li>
+              <li class="c" aria-hidden="true">
+                <svg viewBox="0 0 120 120"><use href="#sunH" /></svg>
+              </li>
+            </ol>
+          </div>
+        </section>
+
+        <section class="fx-b fx-say" id="f-research">
+          <div class="fx-in">
+            <div class="hd">
+              <h2 style="font-size: clamp(28px, 3.2vw, 42px)">Four problems kept showing up</h2>
+              <p>I started with what’s already published: one academic study, three reviews, and two design critiques.</p>
+            </div>
+            <ul>
+              <li>
+                <h3>Too much at once</h3>
+                <div>
+                  <p>
+                    A 2025 design critique found the daily checklist competing with shops, journeys, community spaces, and upgrade prompts.
+                  </p>
+                  <span class="so">Show today first</span>
+                </div>
+              </li>
+              <li>
+                <h3>Rewards pile up</h3>
+                <div>
+                  <p>
+                    A Slate writer got a burst of notifications each time she finished a goal. She deleted the app after about six weeks.
+                  </p>
+                  <span class="so">Save the rewards for later</span>
+                </div>
+              </li>
+              <li>
+                <h3>Hard to learn</h3>
+                <div>
+                  <p>A YourStory reviewer found no walkthrough, and nothing explaining energy points, rainbow stones, or adventures.</p>
+                  <span class="so">Keep the reward simple</span>
+                </div>
+              </li>
+              <li>
+                <h3>Rewards take over</h3>
+                <div>
+                  <p>
+                    In a 2026 study, a researcher used a self-care app with a virtual pet for nine months. It helped at first. Later, the
+                    rewards became the reason to open it.
+                  </p>
+                  <span class="so">Help people finish and leave</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="fx-b">
+          <div class="fx-in">
+            <div class="fx-2" style="align-items: start">
+              <div>
+                <h2>Some people want more</h2>
+                <p>
+                  An Engadget reviewer keeps more than 20 goals on her list and says the app never scolds her for missing one. The full list
+                  needs to stay for people like her.
+                </p>
+              </div>
+              <div>
+                <h2>There’s already a pause</h2>
+                <p>
+                  Finch has a Pause Mode that saves your streak and hides your goals while you rest. It’s a good safety net, but it’s all or
+                  nothing. I didn’t find anything for the days in between.
+                </p>
+              </div>
+            </div>
+            <h2 style="margin-top: clamp(72px, 9vw, 120px); font-size: clamp(28px, 3.2vw, 42px)">What other apps do on a hard day</h2>
+            <ul class="fx-3">
+              <li>
+                <h3>Habitica</h3>
+                <p>Missing a daily task costs your character health, unless you pause damage in settings.</p>
+                <p class="got">Never make a tired person dig through settings to avoid a penalty.</p>
+              </li>
+              <li>
+                <h3>Daylio</h3>
+                <p>You can log your whole day in two taps, with no typing.</p>
+                <p class="got">Two taps is a good limit for low energy.</p>
+              </li>
+              <li>
+                <h3>How We Feel</h3>
+                <p>Check-ins sort feelings into color groups, including how much energy they carry.</p>
+                <p class="got">Energy is a simple, honest thing to ask about.</p>
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="fx-b">
+          <div class="fx-in fx-2" style="padding-bottom: clamp(28px, 3.5vw, 48px)">
+            <h2>Meet Dani, 24</h2>
+            <p>
+              Dani works part time, takes classes, and downloaded Finch after a rough month. She’s a proto-persona. I made her up from
+              patterns in the reviews, so she’s a guess to test, not a finding.
+            </p>
+          </div>
+          <div class="fx-in">
+            <div class="fx-cast">
+              <div class="g">
+                <svg viewBox="0 0 200 200" aria-hidden="true">
+                  <use href="#rays" />
+                  <use href="#sunH" x="34" y="34" width="132" height="132" />
+                </svg>
+                <h3>On a good day</h3>
+                <p>She checks off six or seven goals and enjoys dressing up her pet.</p>
+              </div>
+              <div class="h">
+                <svg viewBox="0 0 200 160" aria-hidden="true">
+                  <use href="#sunS" x="40" y="0" width="120" height="120" />
+                  <use href="#cld" x="8" y="62" width="184" height="91" fill="#fff" />
+                </svg>
+                <h3>On a hard day</h3>
+                <p>She opens the app, sees everything she hasn’t done, and closes it.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="fx-b fx-ask">
+          <div class="fx-in">
+            <p>
+              How might we make Finch feel doable on a <span style="white-space: nowrap">low-energy</span> day, without taking away what
+              people love?
+            </p>
+          </div>
+        </section>
+
+        <section class="fx-b" id="f-ideas">
+          <div class="fx-in">
+            <div class="fx-2" style="align-items: end">
+              <h2>Three ways to answer that</h2>
+              <p>I sketched three ideas, then compared what each one asks of a tired person.</p>
+            </div>
+            <ul class="fx-pads">
+              <li>
+                <svg class="sks" viewBox="-20 -8 240 376" role="img" aria-label="Sketch of a quiet mode switch in settings">
+                  <g filter="url(#wob)" fill="none" stroke="#1d3fae" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                    <use href="#skp" />
+                    <path
+                      d="M30 92H120M30 132H104M30 252H126M30 292H98M146 86h22v12h-22zM146 126h22v12h-22zM146 246h22v12h-22zM146 286h22v12h-22z"
+                    />
+                    <path d="M22 164H178V224H22Z" fill="#ffd23f" />
+                    <path d="M138 184H168V204H138Z" fill="#fff" />
+                    <circle cx="160" cy="194" r="6" fill="#1d3fae" />
+                  </g>
+                  <g fill="#1d3fae">
+                    <text x="30" y="66" font-size="23">Settings</text>
+                    <text x="32" y="201" font-size="20">Quiet mode</text>
+                  </g>
+                </svg>
+                <h3>Quiet mode</h3>
+                <p>
+                  A switch that hides everything except goals. It’s simple and easy to ignore, but you have to find it and set it up on the
+                  day you feel worst.
+                </p>
+              </li>
+              <li>
+                <svg class="sks" viewBox="-20 -8 240 376" role="img" aria-label="Sketch of one goal with the rest locked">
+                  <g filter="url(#wob)" fill="none" stroke="#1d3fae" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                    <use href="#skp" />
+                    <path d="M24 80H176V170H24Z" fill="#a9d5ff" />
+                    <path d="M24 188H176V226H24ZM24 240H176V278H24ZM24 292H176V330H24Z" stroke-dasharray="7 7" />
+                    <path
+                      d="M92 206h16v12h-16zM95 206v-5a5 5 0 0 1 10 0v5M92 258h16v12h-16zM95 258v-5a5 5 0 0 1 10 0v5M92 310h16v12h-16zM95 310v-5a5 5 0 0 1 10 0v5"
+                    />
+                  </g>
+                  <g fill="#1d3fae">
+                    <text x="36" y="62" font-size="21">First, this one</text>
+                    <text x="46" y="132" font-size="22">Drink water</text>
+                  </g>
+                </svg>
+                <h3>One at a time</h3>
+                <p>
+                  Show one goal and lock the rest until it’s done, which a 2026 critique suggested for quests. It’s very focused, but if the
+                  first goal is the hard one, you’re stuck.
+                </p>
+              </li>
+              <li>
+                <svg class="sks" viewBox="-20 -8 240 376" role="img" aria-label="Sketch of an energy question with three answers">
+                  <g filter="url(#wob)" fill="none" stroke="#1d3fae" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                    <use href="#skp" />
+                    <circle cx="100" cy="86" r="32" fill="#ffd23f" />
+                    <path d="M140 86L147 86M128 114L133 119M72 114L67 119M60 86L53 86M72 58L67 53M100 46L100 39M128 58L133 53" />
+                    <path d="M86 84q5 5 10 0M106 84q5 5 10 0M95 97q5 4 10 0" />
+                    <path d="M26 190H174V228H26ZM26 240H174V278H26ZM26 290H174V328H26Z" fill="#ffffff" />
+                  </g>
+                  <g fill="#1d3fae" text-anchor="middle">
+                    <text x="100" y="146" font-size="20">How much energy</text>
+                    <text x="100" y="168" font-size="20">today?</text>
+                    <text x="100" y="216" font-size="20">a little</text>
+                    <text x="100" y="266" font-size="20">some</text>
+                    <text x="100" y="316" font-size="20">plenty</text>
+                  </g>
+                </svg>
+                <h3>Ask, then fit the day</h3>
+                <p>
+                  One question sets how many goals you see. It adds a tap each morning, but there’s nothing to set up, and it works on good
+                  days and hard days.
+                </p>
+                <p class="pick">I chose this one. It’s the only idea that changes with the person.</p>
+              </li>
+            </ul>
+            <div style="margin-top: clamp(90px, 11vw, 160px); text-align: center">
+              <h2>Every answer leads somewhere</h2>
+              <p style="margin: 18px auto 0">Even “I can’t today.” Nobody has to dig through settings to get a break.</p>
+            </div>
+            <div class="fx-tree">
+              <b>Open the app</b><i></i>
+              <div class="q">How much energy do you have today?</div>
+              <i></i>
+              <ul>
+                <li>
+                  <svg viewBox="0 0 64 48" aria-hidden="true"><use href="#i0" /></svg><b>A little</b>One goal
+                </li>
+                <li>
+                  <svg viewBox="0 0 64 48" aria-hidden="true"><use href="#i1" /></svg><b>Some</b>Three goals
+                </li>
+                <li>
+                  <svg viewBox="0 0 64 48" aria-hidden="true"><use href="#i2" /></svg><b>Plenty</b>The full list
+                </li>
+                <li>
+                  <svg viewBox="0 0 64 48" aria-hidden="true"><use href="#i3" /></svg><b>Rest day</b>No goals, and your streak is safe
+                </li>
+              </ul>
+              <i style="margin-top: 14px"></i><b>Finish a goal</b><small>One calm response, then you can leave</small
+              ><i style="margin-top: 12px"></i><b>Evening recap</b><small>All the rewards, once</small>
+            </div>
+          </div>
+        </section>
+
+        <section class="fx-b">
+          <div class="fx-in fx-2">
+            <div>
+              <h2>Making room for today</h2>
+              <p>
+                I mapped what asks for your attention on the home screen. Then I gave most of the space to two things: your pet and today.
+              </p>
+              <p style="font-size: 16px; color: var(--soft)">
+                This is a simplified map based on the 2025 critique, not a copy of the real layout.
+              </p>
+            </div>
+            <div class="fx-map">
+              <figure>
+                <figcaption>Now</figcaption>
+                <div class="now"><i class="t">Daily goals</i><i>Shops</i><i>Guided journeys</i><i>Community</i><i>Upgrade prompts</i></div>
+              </figure>
+              <figure>
+                <figcaption>Concept</figcaption>
+                <div class="new"><i class="p">Your pet</i><i class="t">Today’s goals, sized to your energy</i><i>Explore</i></div>
+              </figure>
+            </div>
+          </div>
+        </section>
+
+        <section class="fx-b" id="f-wire">
+          <div class="fx-in">
+            <div class="fx-2" style="align-items: end">
+              <h2>Wireframes</h2>
+              <p>
+                I worked without color first, so I could focus on order and wording. If a screen only made sense in color, it wasn’t ready.
+              </p>
+            </div>
+            <div class="fx-blue"><div class="fx-wires" id="wires"></div></div>
+          </div>
+        </section>
+
+        <section class="fx-b">
+          <div class="fx-in">
+            <div class="fx-2" style="align-items: end">
+              <h2>What changed along the way</h2>
+              <p>Three early ideas didn’t hold up once I walked through them as Dani on a hard day.</p>
+            </div>
+            <ul class="fx-ch">
+              <li>
+                <div class="art">
+                  <svg class="sks" viewBox="-20 -8 240 376" role="img" aria-label="Sketch of a one to ten energy slider">
+                    <g filter="url(#wob)" fill="none" stroke="#1d3fae" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                      <use href="#skp" />
+                      <circle cx="100" cy="92" r="32" fill="#ffd23f" />
+                      <path d="M140 92L147 92M128 120L133 125M72 120L67 125M60 92L53 92M72 64L67 59M100 52L100 45M128 64L133 59" />
+                      <path d="M86 90q5 5 10 0M106 90q5 5 10 0M95 103q5 4 10 0" />
+                      <path d="M30 224H170M30 216v16M170 216v16" />
+                      <circle cx="84" cy="224" r="12" fill="#ffd23f" />
+                      <path d="M44 290H156V326H44Z" />
+                    </g>
+                    <g fill="#1d3fae" text-anchor="middle">
+                      <text x="100" y="158" font-size="20">Rate your energy</text>
+                      <text x="84" y="202" font-size="26">4?</text>
+                      <text x="30" y="256" font-size="18">1</text>
+                      <text x="168" y="256" font-size="18">10</text>
+                      <text x="100" y="315" font-size="20">Next</text>
+                    </g>
+                  </svg>
+                  <div class="fr" data-s="in"></div>
+                </div>
+                <div>
+                  <h3>A number became a word</h3>
+                  <p>
+                    I started with a slider from 1 to 10. But deciding between a 4 and a 5 is its own little task. Three plain answers are
+                    faster, and each one clearly changes what comes next.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <div class="art">
+                  <svg class="sks" viewBox="-20 -8 240 376" role="img" aria-label="Sketch of reward pop-ups stacked on a goal">
+                    <g filter="url(#wob)" fill="none" stroke="#1d3fae" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                      <use href="#skp" />
+                      <path d="M26 64H174M26 88H140M26 112H160M26 312H174" stroke="#8fb2ea" />
+                      <path d="M28 96H158V160H28Z" fill="#a9d5ff" />
+                      <path d="M44 152H176V216H44Z" fill="#ffd23f" />
+                      <path d="M26 208H160V272H26Z" fill="#ffffff" />
+                    </g>
+                    <g fill="#1d3fae">
+                      <text x="44" y="134" font-size="21">+5 energy!</text>
+                      <text x="58" y="191" font-size="21">New story!</text>
+                      <text x="42" y="247" font-size="21">New in shop!</text>
+                    </g>
+                  </svg>
+                  <div class="fr" data-s="done"></div>
+                </div>
+                <div>
+                  <h3>Pop-ups became one calm line</h3>
+                  <p>
+                    My first version celebrated every goal with its own pop-ups, which is the exact problem from the research. Now the cloud
+                    moves and one line changes. Everything else waits for the evening recap.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <div class="art">
+                  <svg class="sks" viewBox="-20 -8 240 376" role="img" aria-label="Sketch of a home screen with five tabs">
+                    <g filter="url(#wob)" fill="none" stroke="#1d3fae" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                      <use href="#skp" />
+                      <path d="M26 84H174V124H26ZM26 136H174V176H26ZM26 188H174V228H26Z" fill="#ffffff" />
+                      <path d="M10 290H190" />
+                      <path d="M20 300h24v20h-24zM54 300h24v20h-24zM88 300h24v20h-24zM122 300h24v20h-24zM156 300h24v20h-24z" />
+                      <path d="M50 292V344M84 292V344M118 292V344M152 292V344" stroke="#8fb2ea" />
+                    </g>
+                    <g fill="#1d3fae">
+                      <text x="28" y="66" font-size="22">Today</text>
+                      <text x="38" y="111" font-size="19">Drink water</text>
+                      <text x="38" y="163" font-size="19">Step outside</text>
+                      <text x="38" y="215" font-size="19">Text a friend</text>
+                      <text x="24" y="272" font-size="17">5 tabs is too many</text>
+                    </g>
+                  </svg>
+                  <div class="fr" data-s="some"></div>
+                </div>
+                <div>
+                  <h3>Five tabs became three</h3>
+                  <p>
+                    Shops, friends, and journeys each had a tab, so they still competed with today. Putting them together in Explore keeps
+                    them one tap away without asking for attention.
+                  </p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="fx-b">
+          <div class="fx-in">
+            <div class="fx-2" style="align-items: end">
+              <h2>A sky for every day</h2>
+              <p>
+                I wanted the app to feel like opening a curtain: light, soft, and quiet. Yellow always means “do this next,” and blue means
+                “done.” At night the whole screen goes dark, so the day feels finished.
+              </p>
+            </div>
+            <div class="fx-bars" id="cols"></div>
+            <div style="margin-top: 56px">
+              <h3>The sun is the companion</h3>
+              <p style="margin-top: 8px">
+                It stands in for Finch’s pet. On low-energy days it tucks in behind a cloud, and it never looks sad or disappointed.
+              </p>
+              <div class="fx-wx">
+                <figure>
+                  <div data-sky="low"></div>
+                  <figcaption>A little</figcaption>
+                </figure>
+                <figure>
+                  <div data-sky="mid"></div>
+                  <figcaption>Some</figcaption>
+                </figure>
+                <figure>
+                  <div data-sky="high"></div>
+                  <figcaption>Plenty</figcaption>
+                </figure>
+                <figure>
+                  <div data-sky="night"></div>
+                  <figcaption>Good night</figcaption>
+                </figure>
+              </div>
+              <div class="fx-2" style="margin-top: 64px; align-items: start">
+                <div class="fx-ty">
+                  <h3>Round, friendly type</h3>
+                  <div>
+                    <b style="font-size: 40px; letter-spacing: -0.03em; line-height: 1.1">One small thing</b><span>Title, extra bold</span>
+                  </div>
+                  <div><b style="font-weight: 700; font-size: 21px">Drink a glass of water</b><span>Goal, bold</span></div>
+                  <div>That’s enough for today.<span>Body, medium</span></div>
+                </div>
+                <div>
+                  <h3 style="margin-bottom: 14px">Goals, before and after</h3>
+                  <div class="dev parts" aria-hidden="true" style="background: #f3f8ff">
+                    <span class="it" style="background: #e1efff"><i class="ck"></i>To do</span
+                    ><span class="it" aria-pressed="true"><i class="ck"></i>Done</span><span class="it hot mid">Next step</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="fx-b" id="f-proto">
+          <div class="fx-in">
+            <div class="fx-2" style="align-items: end">
+              <h2>Try the prototype</h2>
+              <p>Tap an answer and watch the weather change. It takes two taps to go from opening the app to finishing a goal.</p>
+            </div>
+            <div class="fx-stage" id="fxStage" data-w="mid" style="margin-top: 36px">
+              <svg class="cl c1" viewBox="0 0 150 74" aria-hidden="true"><use href="#cld" /></svg
+              ><svg class="cl c2" viewBox="0 0 150 74" aria-hidden="true"><use href="#cld" /></svg>
+              <div class="fx-try">
+                <ul>
+                  <li>
+                    <h3>Ask before showing the list</h3>
+                    <p>The answer decides how many goals you see.</p>
+                  </li>
+                  <li>
+                    <h3>Give today its own space</h3>
+                    <p>Shops, journeys, and friends wait in Explore.</p>
+                  </li>
+                </ul>
+                <div>
+                  <div class="fx-seg" role="group" aria-label="Prototype style">
+                    <button type="button" id="skW" aria-pressed="false">Wireframe</button
+                    ><button type="button" id="skF" aria-pressed="true">Final</button>
+                  </div>
+                  <div class="fr"><div class="dev" id="dev"></div></div>
+                  <div class="fx-ctl">
+                    <button type="button" id="toNight">Skip to tonight</button><button type="button" id="again">Start over</button>
+                  </div>
+                </div>
+                <ul>
+                  <li>
+                    <h3>Save the rewards for tonight</h3>
+                    <p>Finishing a goal gets one calm response.</p>
+                  </li>
+                  <li>
+                    <h3>Leave room for everyone</h3>
+                    <p>In Me, people who love a long list can show it every day, or turn the question off.</p>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="f-final" class="fx-b">
+          <div class="fx-in">
+            <h2>All the screens</h2>
+            <p style="margin-top: 14px">Eight screens cover a full day, from the first question to the last one.</p>
+          </div>
+          <div class="fx-row" id="finals" tabindex="0" role="group" aria-label="Final screens"></div>
+        </section>
+
+        <div class="fx-b fx-end" style="padding-bottom: 0">
+          <div class="fx-in">
+            <section>
+              <h2>Checking my own work</h2>
+              <div class="w">
+                <p><b>Easy to read.</b> Every text and background pair above passes the 4.5 to 1 contrast that WCAG AA asks for.</p>
+                <p><b>Easy to tap.</b> Every button in the prototype is at least 44 pixels tall.</p>
+                <p><b>Not only color.</b> A finished goal gets a check mark as well as a new color.</p>
+                <p><b>Easy to undo.</b> Tapping a finished goal again brings it back.</p>
+                <p><b>Calm by default.</b> If someone’s phone is set to reduce motion, the sun and the weather stay still.</p>
+              </div>
+            </section>
+            <section>
+              <h2>The trade-offs</h2>
+              <div class="w">
+                <p>
+                  This version isn’t free. Moving the shop could mean fewer purchases, and friends could get fewer visits. The check-in also
+                  adds a tap every morning.
+                </p>
+                <p>
+                  There’s also a risk that “a little” becomes a habit, and people stop stretching on days they could do more. I think calmer
+                  is worth trying, but I’d want proof before building it.
+                </p>
+              </div>
+            </section>
+            <section>
+              <h2>How I’d test it</h2>
+              <p style="margin-top: 18px">
+                None of this has been tested yet. I’d start with five people who are new to Finch and five who use it now, trying both
+                versions. I’d set these goals before starting.
+              </p>
+              <ul class="fx-tests">
+                <li>
+                  <h3>Finish one goal when you’re exhausted</h3>
+                  <p>I’d measure time and taps to finish.</p>
+                  <p class="ok">Faster than today’s version</p>
+                </li>
+                <li>
+                  <h3>Find the shop</h3>
+                  <p>I’d see whether people find it without help.</p>
+                  <p class="ok">At least 8 of 10</p>
+                </li>
+                <li>
+                  <h3>Explain what you earned today</h3>
+                  <p>I’d see whether people can say it in their own words.</p>
+                  <p class="ok">At least 8 of 10</p>
+                </li>
+                <li>
+                  <h3>Tell me how that felt</h3>
+                  <p>I’d note what they say, and where they hesitate.</p>
+                  <p class="ok">Nobody says it felt like a chore</p>
+                </li>
+              </ul>
+            </section>
+            <section>
+              <h2>What I took away</h2>
+              <div class="w">
+                <p>
+                  The hardest part wasn’t adding something new. It was deciding what could wait. Most of what I changed is about when things
+                  show up, not whether they exist.
+                </p>
+                <p>
+                  Next, I’d test the energy question by itself. If people skip it or feel judged by it, the rest of the idea has to change.
+                </p>
+              </div>
+            </section>
+            <section class="src">
+              <h2>Sources</h2>
+              <ul class="w">
+                <li>
+                  <a href="https://research.chalmers.se/en/publication/552903" target="_blank" rel="noopener"
+                    >Living with a gamified self-care app through seasonal depression</a
+                  >, Chalmers University of Technology, 2026
+                </li>
+                <li>
+                  <a href="https://ixd.prattsi.org/2025/09/design-critique-finch-ios-app-2/" target="_blank" rel="noopener"
+                    >Design Critique: Finch (iOS App)</a
+                  >, Pratt Institute IXD, 2025
+                </li>
+                <li>
+                  <a href="https://ixd.prattsi.org/2026/02/design-critique-finch-self-care-pet-ios-app/" target="_blank" rel="noopener"
+                    >Design Critique: Finch – Self-Care Pet</a
+                  >, Pratt Institute IXD, 2026
+                </li>
+                <li>
+                  <a href="https://slate.com/technology/2026/09/finch-app-self-care-wellness-review.html" target="_blank" rel="noopener"
+                    >Finch app review</a
+                  >, Slate, 2026
+                </li>
+                <li>
+                  <a
+                    href="https://www.engadget.com/apps/this-self-care-virtual-pet-is-helping-me-get-my-act-together-160027169.html"
+                    target="_blank"
+                    rel="noopener"
+                    >This self-care virtual pet is helping me get my act together</a
+                  >, Engadget, 2025
+                </li>
+                <li>
+                  <a
+                    href="https://yourstory.com/2022/06/app-review-self-care-pet-finch-gamifies-mental-wellbeing"
+                    target="_blank"
+                    rel="noopener"
+                    >Finch’s gamification of self-care is a hit and a miss</a
+                  >, YourStory, 2022
+                </li>
+                <li>
+                  Finch Help Center:
+                  <a href="https://help.finchcare.com/hc/en-us/articles/42149821015693-New-User-Guide" target="_blank" rel="noopener"
+                    >New User Guide</a
+                  >
+                  and
+                  <a href="https://help.finchcare.com/hc/en-us/articles/37936144770701-Pause-Mode" target="_blank" rel="noopener"
+                    >Pause Mode</a
+                  >
+                </li>
+                <li>
+                  Other apps: <a href="https://habitica.fandom.com/wiki/Rest_in_the_Inn" target="_blank" rel="noopener">Habitica Wiki</a>,
+                  <a href="https://daylio.net/" target="_blank" rel="noopener">Daylio</a>, and
+                  <a href="https://apps.apple.com/story/id1638393948" target="_blank" rel="noopener">How We Feel on the App Store</a>
+                </li>
+              </ul>
+            </section>
+            <a class="fx-nx" href="#carwise"
+              >Next: CarWise<svg viewBox="0 0 44 44" aria-hidden="true">
+                <path
+                  d="M6 22H37M24 9L37 22L24 35"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                /></svg
+            ></a>
+          </div>
+        </div>
+      </article>
+
+      <!-- ============ ABOUT ============ -->
+      <section class="wrap" data-view="about" data-title="About Urwah Alpial">
+        <div class="in">
+          <div class="me">
+            <div class="moon">
+              <img src="images/urwah.webp" alt="Urwah Alpial" /><img class="c1" src="images/cloud-1.webp" alt="" /><img
+                class="c2"
+                src="images/cloud-2.webp"
+                alt=""
+              />
+            </div>
+            <div>
+              <h1 tabindex="-1">About me</h1>
+              <p class="lead">
+                I’m a UX/UI designer with a background in marketing. I’ve designed for a Montessori school, a nonprofit, and a medical
+                software company, and today I create campaign content at Thunderly Marketing. In every role, my goal has been to make things
+                clear and easy for people to use.
+              </p>
+              <p>
+                On CarWise, I led the research into how first-time car buyers feel about financing and dealerships. I’m also an MBA in
+                Marketing student at the University of North Texas, where I’m learning more about how marketing and UX/UI work together.
+              </p>
+              <a class="btn" href="Urwah_Alpial_Resume.pdf" download="Urwah_Alpial_Resume.pdf">Download résumé</a>
+            </div>
+          </div>
+          <section class="sec">
+            <h2>Experience</h2>
+            <ul class="jobs">
+              <li>
+                <b>Thunderly Marketing</b><span>August 2026 to now</span
+                ><em>Creative Services, previously Brand Management Account Coordinator</em>
+                <p>Web, email, print, and video campaign content for national franchise brands</p>
+              </li>
+              <li>
+                <b>Little Leaders Montessori</b><span>August 2018 to August 2026</span><em>Head Creative Director</em>
+                <p>Social media, marketing campaigns, and promotional materials</p>
+              </li>
+              <li>
+                <b>Ambridge Hospitality</b><span>June to August 2026</span><em>Marketing Mentorship Program</em>
+                <p>Hospitality marketing, brand strategy, and customer engagement</p>
+              </li>
+              <li>
+                <b>Breaking Barriers Non-Profit</b><span>August 2020 to April 2025</span
+                ><em>Director of Creative Services &amp; Marketing</em>
+                <p>Website development, brand strategy, and social media</p>
+              </li>
+              <li>
+                <b>Practice EHR</b><span>June 2024 to February 2025</span><em>Assistant UX/UI Designer</em>
+                <p>Web and interface design</p>
+              </li>
+            </ul>
+          </section>
+          <section class="sec">
+            <h2>Education</h2>
+            <ul class="jobs">
+              <li><b>University of North Texas</b><span></span><em>MBA, Marketing Concentration</em></li>
+              <li>
+                <b>University of Texas at Dallas</b><span></span
+                ><em
+                  >BA in Arts, Technology, and Emerging Communication<br />Certificate in Applied Experience Design and Research (UX/UI)</em
+                >
+              </li>
+            </ul>
+          </section>
+          <section class="sec">
+            <h2>What I work with</h2>
+            <ul class="tags">
+              <li>Figma</li>
+              <li>UX research</li>
+              <li>UI design</li>
+              <li>HTML</li>
+              <li>Java</li>
+              <li>WordPress</li>
+              <li>Adobe Creative Suite</li>
+              <li>Brand strategy</li>
+              <li>Content creation</li>
+              <li>Visual communication</li>
+              <li>Cross-functional collaboration</li>
+            </ul>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============ CONTACT ============ -->
+    <footer class="wrap" id="contact">
+      <div class="in">
+        <div>
+          <h2>Let’s talk</h2>
+          <a class="mail" id="mail" href="mailto:urwahalpial@gmail.com">urwahalpial@gmail.com</a>
+        </div>
+        <div class="acts">
+          <button class="btn fill" id="copy" type="button">Copy email</button
+          ><a class="btn" href="https://www.linkedin.com/in/urwah-alpial" target="_blank" rel="noopener">LinkedIn</a
+          ><a class="btn" href="Urwah_Alpial_Resume.pdf" target="_blank" rel="noopener">Résumé</a>
+        </div>
+        <p class="small">© 2026 Urwah Alpial</p>
+      </div>
+    </footer>
+    <dialog id="big" aria-label="Larger image">
+      <div><img id="bigImg" alt="" /></div>
+      <button class="btn" id="bigClose" type="button">Close</button>
+    </dialog>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
